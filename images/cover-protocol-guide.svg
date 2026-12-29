@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0b0f1a"/>
+  <rect x="28" y="28" width="584" height="304" rx="12" fill="#101522" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="56" y="70" font-family="sans-serif" font-size="22" font-weight="700" fill="#f1f5f9">常见代理与 VPN 传输协议对比</text>
+  <g transform="translate(56,100)" font-family="sans-serif">
+    <rect width="122" height="194" rx="10" fill="#161d2f" stroke="#22d3ee" stroke-opacity="0.35"/>
+    <text x="61" y="36" font-family="monospace" font-size="14" font-weight="700" fill="#22d3ee" text-anchor="middle">VLESS</text>
+    <text x="61" y="68" font-size="12" fill="#cbd5e1" text-anchor="middle">Reality/TLS</text>
+    <text x="61" y="102" font-size="12" fill="#34d399" text-anchor="middle">抗特征强</text>
+    <text x="61" y="134" font-size="12" fill="#8b9bb4" text-anchor="middle">轻量低开销</text>
+
+    <rect x="136" width="122" height="194" rx="10" fill="#161d2f" stroke="#a78bfa" stroke-opacity="0.35"/>
+    <text x="197" y="36" font-family="monospace" font-size="14" font-weight="700" fill="#a78bfa" text-anchor="middle">Trojan</text>
+    <text x="197" y="68" font-size="12" fill="#cbd5e1" text-anchor="middle">标准 HTTPS</text>
+    <text x="197" y="102" font-size="12" fill="#34d399" text-anchor="middle">专线常用</text>
+    <text x="197" y="134" font-size="12" fill="#8b9bb4" text-anchor="middle">兼容性优秀</text>
+
+    <rect x="272" width="122" height="194" rx="10" fill="#161d2f" stroke="#fbbf24" stroke-opacity="0.35"/>
+    <text x="333" y="36" font-family="monospace" font-size="14" font-weight="700" fill="#fbbf24" text-anchor="middle">Hysteria2</text>
+    <text x="333" y="68" font-size="12" fill="#cbd5e1" text-anchor="middle">基于 QUIC</text>
+    <text x="333" y="102" font-size="12" fill="#34d399" text-anchor="middle">弱网加速</text>
+    <text x="333" y="134" font-size="12" fill="#8b9bb4" text-anchor="middle">高丢包优化</text>
+
+    <rect x="408" width="122" height="194" rx="10" fill="#161d2f" stroke="#34d399" stroke-opacity="0.35"/>
+    <text x="469" y="36" font-family="monospace" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">WireGuard</text>
+    <text x="469" y="68" font-size="12" fill="#cbd5e1" text-anchor="middle">现代 VPN</text>
+    <text x="469" y="102" font-size="12" fill="#22d3ee" text-anchor="middle">极速握手</text>
+    <text x="469" y="134" font-size="12" fill="#8b9bb4" text-anchor="middle">商业 VPN 主流</text>
+  </g>
+</svg>

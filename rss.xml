@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>VPNKnows 机场节点与 VPN 知识站</title>
+    <link>https://vpnknows.blog/</link>
+    <description>VPNKnows（vpnknows.blog）汇总 15 家主流机场节点的价格、流量、线路架构与实测排行，覆盖微风网络、隐形人、大佬云、飞猫云、闪跃等独立测评，并提供商业 VPN 对比与全平台使用教程。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 29 Dec 2026 08:05:00 GMT</lastBuildDate>
+    <atom:link href="https://vpnknows.blog/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>买机场和 VPN 选月付还是年付？普通读者的资金风控指南</title>
+      <link>https://vpnknows.blog/blog/yearly-vs-monthly-plan-risk-control.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/yearly-vs-monthly-plan-risk-control.html</guid>
+      <description>机场节点受上游线路与本地宽带适配影响大，新人应先月付实测；商业 VPN 若具备 30 天退款保障则可先测后定长期折扣。</description>
+      <category>博客文章</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2026 机场推荐与VPN推荐避坑清单：新手最容易忽略的 6 个细节</title>
+      <link>https://vpnknows.blog/blog/how-to-avoid-pitfalls.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/how-to-avoid-pitfalls.html</guid>
+      <description>选型时避开永久免费、一次买断、不看流量倍率与首次直接年付四大雷区，优先从月付小套餐验证本地宽带体验。</description>
+      <category>博客文章</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Windows 与 macOS 使用 Clash Verge Rev 导入订阅及规则分流教程</title>
+      <link>https://vpnknows.blog/tutorials/clash-verge-windows-macos-setup.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/tutorials/clash-verge-windows-macos-setup.html</guid>
+      <description>4 步完成 Clash Verge Rev 安装、导入机场订阅、开启规则模式分流与设置每日自动更新，新手 5 分钟即可顺畅上手。</description>
+      <category>使用教程</category>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>全球云 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/globalcloud.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/globalcloud.html</guid>
+      <description>全球云（总榜 #15，综合评分 8.9/10）采用中转优化，起步 ¥20 / 月/120 GB / 月，进阶 ¥38/300 GB（800 Mbps / 6 台），支持 VLESS/Trojan，覆盖港 / 台 / 日 / 新 / 美，适合重视节点在线率、中档预算且需要 300GB 大流量的用户。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>灵动云 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/lingdong.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/lingdong.html</guid>
+      <description>灵动云（总榜 #14，综合评分 9.0/10）采用优化节点，起步 ¥20 / 月/100 GB / 月，进阶 ¥36/260 GB（800 Mbps / 6 台），支持 Trojan/Shadowsocks，覆盖港 / 台 / 日 / 新 / 美，适合偏好简洁稳定、以 Trojan 协议为主的日常办公与观影用户。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>浪网 WaveNet 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/wavenet.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/wavenet.html</guid>
+      <description>浪网 WaveNet（总榜 #13，综合评分 9.0/10）采用自研客户端优化线路，起步 ¥30 / 月/150 GB / 月，进阶 ¥58/360 GB（1000 Mbps / 8 台），支持 VLESS/Trojan，覆盖港 / 台 / 日 / 新 / 美 / 英 / 德，适合追求抗干扰能力、多地区节点与 8 设备高并发的进阶用户。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>梯子云 LadderCloud 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/laddercloud.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/laddercloud.html</guid>
+      <description>梯子云 LadderCloud（总榜 #12，综合评分 9.1/10）采用优化中转 / 专线，起步 ¥25 / 月/125 GB / 月，进阶 ¥48/350 GB（最高可扩展 500GB）（1000 Mbps / 6 台），支持 Shadowsocks/Trojan/V2Ray，覆盖港 / 台 / 日 / 新 / 美 / 英，适合需要大流量弹性升级与中转/专线双轨切换的重度用户。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>飞V 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/flyv.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/flyv.html</guid>
+      <description>飞V（总榜 #11，综合评分 9.1/10）采用优化线路，起步 ¥4.9 / 月/100 GB / 月，进阶 ¥29/200 GB（500 Mbps / 5 台），支持 Trojan/V2Ray，覆盖港 / 台 / 日 / 新 / 美，适合超低预算入门试水、偶尔查资料及寻找不限时备用订阅的读者。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>隐形人 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/invisible.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/invisible.html</guid>
+      <description>隐形人（总榜 #10，综合评分 9.2/10）采用IEPL 纯专线，起步 ¥24 / 月/144 GB / 月，进阶 ¥48/350 GB（1000 Mbps / 8 台），支持 Shadowsocks/Trojan/Hysteria2，覆盖港 / 台 / 日 / 新 / 美 / 英 / 韩，适合重度远程办公、AI 开发者、晚高峰零容忍断流用户。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>跨界 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/kuajie.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/kuajie.html</guid>
+      <description>跨界（总榜 #09，综合评分 9.2/10）采用全专线架构，起步 ¥20 / 月/120 GB / 月，进阶 ¥42/320 GB（1000 Mbps / 6 台），支持 Shadowsocks/Trojan，覆盖港 / 台 / 日 / 新 / 美 / 英，适合需要手机低功耗稳定在线、全专线抗波动的办公与流媒体用户。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>萤火虫（Firefly） 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/firefly.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/firefly.html</guid>
+      <description>萤火虫（Firefly）（总榜 #08，综合评分 9.3/10）采用优质线路，起步 约 ¥8 / 月（年付折算）/60 GB / 月，进阶 ¥16/160 GB（600 Mbps / 5 台），支持 VLESS/Trojan，覆盖港 / 台 / 日 / 新 / 美，适合轻中度资料查阅、预算控制在 15 元左右的新手与日常用户。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>闪跃 FlashLeap 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/flashleap.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/flashleap.html</guid>
+      <description>闪跃 FlashLeap（总榜 #07，综合评分 9.3/10）采用IPLC 纯专线，起步 ¥24 / 月/150 GB / 月，进阶 ¥46/360 GB（1000 Mbps / 6 台），支持 Shadowsocks/Trojan/V2Ray，覆盖港 / 台 / 日 / 新 / 美，适合对延迟抖动敏感的远程会议、SSH 开发及低延迟跨区场景。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>灵猫 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/civet.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/civet.html</guid>
+      <description>灵猫（总榜 #06，综合评分 9.4/10）采用IPLC 专线，起步 ¥25 / 月/150 GB / 月，进阶 ¥48/350 GB（1000 Mbps / 6 台），支持 V2Ray/Shadowsocks，覆盖港 / 台 / 日 / 新 / 美 / 英，适合对原生 IP 纯净度、4K 流媒体与 AI 服务稳定性要求较高的读者。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>无忧 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/wuyou.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/wuyou.html</guid>
+      <description>无忧（总榜 #05，综合评分 9.4/10）采用IPLC 专线，起步 ¥19 / 月/100 GB / 月，进阶 ¥36/260 GB（800 Mbps / 6 台），支持 Shadowsocks/V2Ray，覆盖港 / 台 / 日 / 新 / 美，适合想以 20 元内月付门槛体验 IPLC 专线稳定性的日常用户。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>大佬云 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/dalaoyun.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/dalaoyun.html</guid>
+      <description>大佬云（总榜 #04，综合评分 9.5/10）采用优质骨干中转 / 专线，起步 ¥18 / 月/180 GB / 月，进阶 ¥38/450 GB（1200 Mbps / 8 台），支持 Shadowsocks/Trojan/Hysteria2，覆盖港 / 台 / 日 / 新 / 美 / 英 / 德，适合多设备家庭、远程团队办公与需要高防抗抖动的大带宽场景。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>飞猫云 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/flycat.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/flycat.html</guid>
+      <description>飞猫云（总榜 #03，综合评分 9.6/10）采用IEPL / IPLC + 优质中转，起步 约 ¥7 / 月（年付折算）/150 GB / 月，进阶 ¥16/350 GB（800 Mbps / 6 台），支持 Shadowsocks/V2Ray/Trojan，覆盖港 / 台 / 日 / 新 / 美 / 韩，适合看重性价比、新手快速上手及 4K 视频追剧读者。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>暮光网络 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/twilight.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/twilight.html</guid>
+      <description>暮光网络（总榜 #02，综合评分 9.7/10）采用专线节点，起步 ¥20 / 月/120 GB / 月，进阶 ¥38/300 GB（800 Mbps / 6 台），支持 VLESS/Shadowsocks，覆盖港 / 台 / 日 / 新 / 美 / 德，适合日常办公、技术检索及需要德国等欧洲节点的稳定用户。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>微风网络 Breezenet 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</title>
+      <link>https://vpnknows.blog/reviews/breezenet.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/reviews/breezenet.html</guid>
+      <description>微风网络 Breezenet（总榜 #01，综合评分 9.8/10）采用IEPL / IPLC 专线，起步 ¥8 / 月/200 GB / 月，进阶 ¥18/500 GB（1000 Mbps / 6 台），支持 VLESS/Shadowsocks/Trojan，覆盖港 / 台 / 日 / 新 / 美 / 英，适合预算敏感但追求专线速度与大流量的学生、观影与日常用户。</description>
+      <category>机场测评</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>机场推荐与VPN推荐怎么选：一文看懂核心差异与场景决策</title>
+      <link>https://vpnknows.blog/vpns/airport-vs-vpn-how-to-choose.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/vpns/airport-vs-vpn-how-to-choose.html</guid>
+      <description>机场节点擅长精细规则分流与亚太低延迟高速连接（如隐形人、微风网络、大佬云等）；商业 VPN 擅长全局流量加密、零配置客户端与第三方无日志审计。</description>
+      <category>VPN 推荐</category>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>高性价比与不限时机场推荐：微风网络、飞猫云、萤火虫与飞V横评</title>
+      <link>https://vpnknows.blog/airports/budget-streaming-airport-picks.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/airports/budget-streaming-airport-picks.html</guid>
+      <description>月付 ¥8/200GB 的微风网络 Breezenet 与 ¥16/350GB 的飞猫云在大流量性价比上表现突出；¥4.9/100GB 起且提供 ¥29/200GB 不限时包的飞V 则非常适合作为轻量入门或备用订阅。</description>
+      <category>机场推荐</category>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2026 稳定专线机场推荐指南：隐形人、大佬云、闪跃与浪网对比</title>
+      <link>https://vpnknows.blog/airports/stable-airport-selection-guide.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/airports/stable-airport-selection-guide.html</guid>
+      <description>追求晚高峰零抖动的读者可优先对比隐形人（¥24/144GB）、大佬云（¥18/180GB）、闪跃 FlashLeap（¥24/150GB）、无忧（¥19/100GB）与浪网 WaveNet（¥30/150GB），均建议先月付实测再续费。</description>
+      <category>机场推荐</category>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>10 元以内高性价比机场怎么选？月付 ¥4.9 到 ¥8 真实对比</title>
+      <link>https://vpnknows.blog/blog/under-10-yuan-budget-airport-guide.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/under-10-yuan-budget-airport-guide.html</guid>
+      <description>在 10 元以内预算区间，微风网络 Breezenet（¥8/200GB）、飞猫云（年付折算约 ¥7/月）、萤火虫（年付折算约 ¥8/月）与飞V（¥4.9/100GB）各有侧重。</description>
+      <category>博客文章</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>20 元档主力机场横向对比：暮光、大佬云、无忧、跨界、灵动与全球云</title>
+      <link>https://vpnknows.blog/blog/around-20-yuan-midrange-airport-picks.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/around-20-yuan-midrange-airport-picks.html</guid>
+      <description>¥18–¥20 是普通用户选购主力机场最集中的黄金预算带，涵盖 IPLC 专线、高防骨干中转与全专线多种架构。</description>
+      <category>博客文章</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Clash Verge 开启 TUN 虚拟网卡模式教程：接管命令行、游戏与桌面应用</title>
+      <link>https://vpnknows.blog/tutorials/clash-verge-tun-mode-guide.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/tutorials/clash-verge-tun-mode-guide.html</guid>
+      <description>系统代理无法接管终端、Docker 与外服游戏，安装 Clash Verge 服务模式并启用 TUN 虚拟网卡即可实现全系统透明分流。</description>
+      <category>使用教程</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>25–58 元高端专线机场值不值得买？哪些人真的需要纯专线</title>
+      <link>https://vpnknows.blog/blog/premium-iplc-iepl-airport-worth-it.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/premium-iplc-iepl-airport-worth-it.html</guid>
+      <description>当网络稳定性直接关系到远程会议、开发效率或跨区协作时，灵猫、闪跃、隐形人、梯子云与浪网的专线与大带宽投入就非常值得。</description>
+      <category>博客文章</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>别只看月费！教你正确计算机场节点的单 GB 真实使用成本</title>
+      <link>https://vpnknows.blog/blog/how-to-calculate-real-gb-cost.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/how-to-calculate-real-gb-cost.html</guid>
+      <description>真实成本等于「套餐价格 ÷ (标称流量 ÷ 常用节点平均倍率)」，结合自身月耗流量才能判断哪档套餐最划算。</description>
+      <category>博客文章</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Windows 使用 v2rayN 配置 VLESS、Trojan 与 Hysteria2 节点完整教程</title>
+      <link>https://vpnknows.blog/tutorials/v2rayn-windows-vless-hysteria2-setup.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/tutorials/v2rayn-windows-vless-hysteria2-setup.html</guid>
+      <description>演示 v2rayN 新版（含 Xray + Sing-box 内核）添加订阅分组、启用路由规则与快速测速切换 Hysteria2 弱网加速节点的全流程。</description>
+      <category>使用教程</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>不限时按量流量包值得买吗？适合哪 4 类人群与使用技巧</title>
+      <link>https://vpnknows.blog/blog/non-expiring-traffic-pack-strategy.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/non-expiring-traffic-pack-strategy.html</guid>
+      <description>不限时流量包不会按月清零，特别适合低频查阅资料用户以及作为主力月付机场之外的应急备用订阅。</description>
+      <category>博客文章</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>大学生与科研新手节点选购指南：论文检索、校园网适配与省钱思路</title>
+      <link>https://vpnknows.blog/blog/student-airport-vpn-selection-guide.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/student-airport-vpn-selection-guide.html</guid>
+      <description>兼顾宿舍校园网认证环境、Google Scholar/GitHub 检索与预算控制，推荐优先选择兼容 TCP 协议且月付友好的方案。</description>
+      <category>博客文章</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>FlClash / Sing-box 轻量跨平台桌面客户端快速上手教程</title>
+      <link>https://vpnknows.blog/tutorials/flclash-singbox-desktop-quickstart.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/tutorials/flclash-singbox-desktop-quickstart.html</guid>
+      <description>适合偏爱极简低内存占用的用户，5 分钟完成 FlClash / Sing-box 客户端订阅导入、分流模式切换与开机自启设置。</description>
+      <category>使用教程</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>机场节点与 VPN 常见问题汇总（FAQ）：订阅、速度与选型答疑</title>
+      <link>https://vpnknows.blog/knowledge/airport-vpn-common-questions-faq.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/knowledge/airport-vpn-common-questions-faq.html</guid>
+      <description>整理了订阅更新失败、测速延迟与实际速度不符、国内网站变慢、多设备并发限制及机场与 VPN 选型等高频排查思路。</description>
+      <category>知识库</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>家庭多设备共用节点怎么选？5–8 台设备并发与大流量方案推荐</title>
+      <link>https://vpnknows.blog/blog/family-multi-device-airport-picks.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/family-multi-device-airport-picks.html</guid>
+      <description>电脑、手机、平板与电视同时在线时，重点关注设备数上限（6–8 台）、月流量（300GB–500GB）与路由器/局域网共享能力。</description>
+      <category>博客文章</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>入手新机场后的 7 天实测验收法：5 个指标判断要不要续费</title>
+      <link>https://vpnknows.blog/blog/how-to-evaluate-new-airport-in-7-days.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/how-to-evaluate-new-airport-in-7-days.html</guid>
+      <description>用 7 天时间系统记录晚高峰速度、断流次数、AI/流媒体解锁稳定性、订阅同步效率与客服响应，告别盲目续费。</description>
+      <category>博客文章</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Windows 关闭代理后断网与端口冲突一键重置教程</title>
+      <link>https://vpnknows.blog/tutorials/windows-proxy-conflict-reset.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/tutorials/windows-proxy-conflict-reset.html</guid>
+      <description>解决强杀客户端后系统残留 127.0.0.1 代理导致全机断网、端口被占用以及多代理软件冲突的完整清理步骤。</description>
+      <category>使用教程</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>主流商业 VPN 推荐指南：隐私审计、加密协议与适用场景对比</title>
+      <link>https://vpnknows.blog/vpns/commercial-vpn-recommendations.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/vpns/commercial-vpn-recommendations.html</guid>
+      <description>商业 VPN 强调开箱即用、全局加密隧道与独立隐私审计，适合经常使用公共 Wi-Fi、海外差旅、远程办公及重视合规隐私保护的用户。</description>
+      <category>VPN 推荐</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>暮光网络 vs 跨界：同为 ¥20/120GB 专线机场该怎么选</title>
+      <link>https://vpnknows.blog/blog/twilight-vs-kuajie-20yuan-dedicated-line.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/twilight-vs-kuajie-20yuan-dedicated-line.html</guid>
+      <description>暮光网络与跨界起步价均为月付 ¥20 / 120GB（500 Mbps / 4 台），核心差异在传输协议、欧洲节点分布与进阶档带宽。</description>
+      <category>博客文章</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>微风网络 Breezenet vs 飞猫云：高性价比大流量机场深度横评</title>
+      <link>https://vpnknows.blog/blog/breezenet-vs-flycat-value-comparison.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/breezenet-vs-flycat-value-comparison.html</guid>
+      <description>榜首微风网络 Breezenet（¥8/200GB，进阶 ¥18/500GB）与季军飞猫云（年付折算约 ¥7/月，月付 ¥16/350GB）谁更适合你？一文看清差异。</description>
+      <category>博客文章</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>VLESS、Trojan、Hysteria2 与 WireGuard 有什么区别？主流协议通俗对比</title>
+      <link>https://vpnknows.blog/knowledge/vless-trojan-hysteria2-wireguard-comparison.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/knowledge/vless-trojan-hysteria2-wireguard-comparison.html</guid>
+      <description>VLESS 与 Trojan 擅长伪装与稳定传输，Hysteria2 基于 QUIC 在高丢包弱网下提速明显（如隐形人、大佬云支持），而 WireGuard 则是商业 VPN 的主流协议。</description>
+      <category>知识库</category>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>大佬云 vs 隐形人：支持 Hysteria2 与 8 台设备的高阶方案对比</title>
+      <link>https://vpnknows.blog/blog/dalaoyun-vs-invisible-high-concurrency.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/dalaoyun-vs-invisible-high-concurrency.html</guid>
+      <description>两者均支持 Shadowsocks + Trojan + Hysteria2 三协议与最高 8 台设备并发，大佬云性价比更高且带宽达 1200 Mbps，隐形人主打 IEPL 纯专线双 ISP 解锁。</description>
+      <category>博客文章</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>macOS（Apple Silicon / Intel）安装 Clash Verge 与首次安全放行教程</title>
+      <link>https://vpnknows.blog/tutorials/macos-clash-verge-apple-silicon-setup.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/tutorials/macos-clash-verge-apple-silicon-setup.html</guid>
+      <description>针对 macOS 访达安装、解决“已损坏/无法验证开发者”提示、菜单栏快捷切节点与系统代理授权的一站式指南。</description>
+      <category>使用教程</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>什么是机场节点、订阅链接与流量倍率？新手入门必读</title>
+      <link>https://vpnknows.blog/knowledge/what-is-airport-node-and-subscription.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/knowledge/what-is-airport-node-and-subscription.html</guid>
+      <description>「机场」指提供多地区代理节点的服务平台，「订阅链接」用于把节点列表自动同步到客户端，「流量倍率」决定使用特定高成本节点时的流量扣除比例。</description>
+      <category>知识库</category>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>无忧 vs 灵动云：100GB–260GB 均衡档机场实测参数对照</title>
+      <link>https://vpnknows.blog/blog/wuyou-vs-lingdong-balanced-comparison.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/wuyou-vs-lingdong-balanced-comparison.html</guid>
+      <description>无忧（¥19/100GB，进阶 ¥36/260GB）与灵动云（¥20/100GB，进阶 ¥36/260GB）档位高度接近，主要区别在线路架构与协议组合。</description>
+      <category>博客文章</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>灵猫 vs 闪跃 FlashLeap：24–25 元 IPLC 纯专线深度对比</title>
+      <link>https://vpnknows.blog/blog/civet-vs-flashleap-iplc-showdown.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/civet-vs-flashleap-iplc-showdown.html</guid>
+      <description>灵猫（¥25/150GB）与闪跃 FlashLeap（¥24/150GB）同属 IPLC 纯专线阵营，前者强在全节点原生 IP 与英区覆盖，后者强在低延迟交互与多协议兼容。</description>
+      <category>博客文章</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>macOS 规则分流进阶：Surge / ClashX Meta 配置策略组与增强模式</title>
+      <link>https://vpnknows.blog/tutorials/macos-surge-clashx-meta-rules.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/tutorials/macos-surge-clashx-meta-rules.html</guid>
+      <description>介绍 macOS 环境下如何配置原生菜单栏客户端的规则分组、开启增强模式（Enhanced Mode）接管全部桌面应用。</description>
+      <category>使用教程</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>直连、中转与 IPLC/IEPL 专线有什么区别？节点线路架构入门</title>
+      <link>https://vpnknows.blog/knowledge/direct-relay-iplc-iepl-line-types.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/knowledge/direct-relay-iplc-iepl-line-types.html</guid>
+      <description>直连成本最低但晚高峰易拥堵；公网中转通过国内优质机房优化路由，性价比突出；IPLC/IEPL 专线走跨境内网通道，延迟低且最稳。</description>
+      <category>知识库</category>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>萤火虫（Firefly）vs 飞V：轻量入门与备用订阅怎么选</title>
+      <link>https://vpnknows.blog/blog/firefly-vs-flyv-lightweight-picks.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/firefly-vs-flyv-lightweight-picks.html</guid>
+      <description>同样面向轻中度与入门预算，萤火虫主打 VLESS+Trojan 现代协议与 600 Mbps 月付版，飞V 主打 ¥4.9 极低门槛与 ¥29/200GB 不限时流量包。</description>
+      <category>博客文章</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DNS 泄漏与隐私保护实用指南：如何检查自己的连接是否安全</title>
+      <link>https://vpnknows.blog/knowledge/dns-leak-and-privacy-protection-guide.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/knowledge/dns-leak-and-privacy-protection-guide.html</guid>
+      <description>即使已开启 VPN 或代理节点，若域名解析仍走本地明文 DNS 就可能发生 DNS 泄漏。开启客户端内置安全 DNS、Fake-IP 或 Kill Switch 可有效降低风险。</description>
+      <category>知识库</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>梯子云 vs 浪网 WaveNet vs 全球云：中高流量与优化线路三方横评</title>
+      <link>https://vpnknows.blog/blog/laddercloud-vs-wavenet-vs-globalcloud.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/laddercloud-vs-wavenet-vs-globalcloud.html</guid>
+      <description>对比梯子云弹性 500GB 大流量、浪网自研抗干扰 8 设备并发与全球云 ¥20/120GB 高可用中转的定位差异。</description>
+      <category>博客文章</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>macOS 终端代理配置教程：一键加速 zsh、Git、Homebrew 与 curl</title>
+      <link>https://vpnknows.blog/tutorials/macos-terminal-zsh-git-homebrew-proxy.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/tutorials/macos-terminal-zsh-git-homebrew-proxy.html</guid>
+      <description>通过 5 行 zsh 别名脚本实现命令行代理秒开秒关，彻底解决 Homebrew、GitHub 克隆与 npm 拉包缓慢问题。</description>
+      <category>使用教程</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>重度观影与大流量用户必看：350GB–500GB 套餐盘点与比价</title>
+      <link>https://vpnknows.blog/blog/best-500gb-large-traffic-airports.html</link>
+      <guid isPermaLink="true">https://vpnknows.blog/blog/best-500gb-large-traffic-airports.html</guid>
+      <description>整理全部提供 350GB–500GB 大流量档位的品牌，按单 GB 成本从低到高帮你选出最划算的大流量方案。</description>
+      <category>博客文章</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

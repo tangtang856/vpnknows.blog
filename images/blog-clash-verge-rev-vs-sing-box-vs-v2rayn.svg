@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="2026 主流桌面代理客户端怎么选？Clash Verge Rev、v2rayN 与 Sing-box 对比 配图">
+  <defs>
+    <linearGradient id="bc-4-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081715"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <linearGradient id="bc-4-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="bc-4-pat" width="32" height="28" patternUnits="userSpaceOnUse"><path d="M8 2 L24 2 L30 14 L24 26 L8 26 L2 14 Z" fill="none" stroke="#34d399" stroke-opacity="0.11"/></pattern>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#bc-4-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#bc-4-pat)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#34d399" stroke-opacity="0.24"/>
+  <rect x="28" y="22" width="166" height="22" rx="11" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.38"/>
+  <text x="111" y="37" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">BLOG · 客户端与分流</text>
+  <text x="612" y="37" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-11-01</text>
+  <text x="28" y="76" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">2026 主流桌面代理客户端怎么选？Clash…</text>
+  <text x="28" y="104" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">Verge Rev、v2rayN 与 Sing-b…</text>
+  <line x1="28" y1="122" x2="612" y2="122" stroke="url(#bc-4-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+  
+  <rect x="28" y="142" width="356" height="142" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.34"/>
+  <text x="44" y="166" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">KEY TAKEAWAY</text>
+  <text x="44" y="196" fill="#f1f5f9" font-family="sans-serif" font-size="12">Clash Verge Rev 界面现代规则强大、v2rayN…</text>
+  <text x="44" y="218" fill="#cbd5e1" font-family="sans-serif" font-size="12">轻巧支持多内核、Sing-box 架构新锐全平台统一，按系统与使用…</text>
+  <text x="44" y="256" fill="#94a3b8" font-family="sans-serif" font-size="10.5">Q: 可以电脑上同时装 Clash Verge 和 v2ra…</text>
+  <rect x="400" y="142" width="212" height="142" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#60a5fa" stroke-opacity="0.36"/>
+  <circle cx="506" cy="204" r="34" fill="#60a5fa" fill-opacity="0.12" stroke="#60a5fa" stroke-width="2"/>
+  <circle cx="506" cy="204" r="18" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-width="1.8"/>
+  <circle cx="506" cy="204" r="5" fill="#f8fafc"/>
+  <text x="506" y="264" text-anchor="middle" fill="#60a5fa" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">客户端与分流</text>
+  <rect x="28" y="302" width="584" height="30" rx="8" fill="#0d1424" fill-opacity="0.88" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <text x="42" y="321" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10">TAGS: #Clash Verge  #v2rayN  #Sing-box</text>
+  <text x="598" y="321" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS KNOWLEDGE BASE</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0b0f1a"/>
+  <rect x="28" y="28" width="584" height="304" rx="12" fill="#101522" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="56" y="70" font-family="sans-serif" font-size="22" font-weight="700" fill="#f1f5f9">机场节点 vs 商业 VPN 核心差异</text>
+  <rect x="56" y="98" width="252" height="200" rx="10" fill="#161d2f" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <text x="76" y="130" font-family="sans-serif" font-size="16" font-weight="700" fill="#22d3ee">机场节点（代理订阅）</text>
+  <text x="76" y="162" font-family="sans-serif" font-size="13" fill="#cbd5e1">• 支持精细域名分流（规则模式）</text>
+  <text x="76" y="190" font-family="sans-serif" font-size="13" fill="#cbd5e1">• 亚太专线延迟低、晚高峰流畅</text>
+  <text x="76" y="218" font-family="sans-serif" font-size="13" fill="#cbd5e1">• 按月流量计费，多客户端通用</text>
+  <text x="76" y="246" font-family="sans-serif" font-size="13" fill="#cbd5e1">• 需自行配置客户端与订阅更新</text>
+
+  <rect x="332" y="98" width="252" height="200" rx="10" fill="#161d2f" stroke="#a78bfa" stroke-opacity="0.45"/>
+  <text x="352" y="130" font-family="sans-serif" font-size="16" font-weight="700" fill="#a78bfa">商业 VPN（加密隧道）</text>
+  <text x="352" y="162" font-family="sans-serif" font-size="13" fill="#cbd5e1">• 全局加密，适合公共 Wi-Fi 防护</text>
+  <text x="352" y="190" font-family="sans-serif" font-size="13" fill="#cbd5e1">• 官方自研客户端，一键开箱即用</text>
+  <text x="352" y="218" font-family="sans-serif" font-size="13" fill="#cbd5e1">• 强调第三方无日志安全审计</text>
+  <text x="352" y="246" font-family="sans-serif" font-size="13" fill="#cbd5e1">• 全球节点覆盖广，按年订阅实惠</text>
+</svg>

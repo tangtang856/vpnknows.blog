@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0b0f1a"/>
+  <rect x="28" y="28" width="584" height="304" rx="12" fill="#101522" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="56" y="72" font-family="monospace" font-size="12" font-weight="700" fill="#34d399">BENCHMARK RANKINGS</text>
+  <text x="56" y="110" font-family="sans-serif" font-size="24" font-weight="700" fill="#f1f5f9">五维量化综合评分榜单</text>
+  <g transform="translate(56,148)" font-family="sans-serif">
+    <text x="0" y="18" font-size="13" fill="#cbd5e1">稳定性</text>
+    <rect x="96" y="6" width="388" height="12" rx="6" fill="#1e293b"/><rect x="96" y="6" width="356" height="12" rx="6" fill="#22d3ee"/>
+    <text x="0" y="54" font-size="13" fill="#cbd5e1">晚高峰速度</text>
+    <rect x="96" y="42" width="388" height="12" rx="6" fill="#1e293b"/><rect x="96" y="42" width="328" height="12" rx="6" fill="#34d399"/>
+    <text x="0" y="90" font-size="13" fill="#cbd5e1">流媒体解锁</text>
+    <rect x="96" y="78" width="388" height="12" rx="6" fill="#1e293b"/><rect x="96" y="78" width="340" height="12" rx="6" fill="#a78bfa"/>
+    <text x="0" y="126" font-size="13" fill="#cbd5e1">性价比评分</text>
+    <rect x="96" y="114" width="388" height="12" rx="6" fill="#1e293b"/><rect x="96" y="114" width="312" height="12" rx="6" fill="#fbbf24"/>
+  </g>
+</svg>

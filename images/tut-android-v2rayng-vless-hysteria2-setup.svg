@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Android v2rayNG 导入订阅教程：支持 VLESS、Trojan 与 Hysteria2 图解封面">
+  <defs>
+    <linearGradient id="tut-16-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091810"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <radialGradient id="tut-16-glow" cx="15%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tut-16-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="tut-16-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="tut-16-pat" width="32" height="28" patternUnits="userSpaceOnUse"><path d="M8 2 L24 2 L30 14 L24 26 L8 26 L2 14 Z" fill="none" stroke="#4ade80" stroke-opacity="0.11" stroke-width="1"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#tut-16-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-16-pat)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-16-glow)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#4ade80" stroke-opacity="0.24"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 22)"><path d="M3 10a7 7 0 0 1 14 0v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#4ade80" stroke-width="2"/><circle cx="7.5" cy="8.5" r="1.1" fill="#4ade80"/><circle cx="12.5" cy="8.5" r="1.1" fill="#4ade80"/></g>
+  <rect x="58" y="21" width="198" height="22" rx="11" fill="#4ade80" fill-opacity="0.14" stroke="#4ade80" stroke-opacity="0.38"/>
+  <text x="70" y="36" fill="#4ade80" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">TUTORIAL #16 · Android</text>
+  <text x="612" y="36" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-11-29</text>
+
+  <!-- Unique Tutorial Title -->
+  <text x="28" y="74" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">Android v2rayNG 导入订阅教程：支持</text>
+  <text x="28" y="102" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">VLESS、Trojan 与 Hysteria2</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="url(#tut-16-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+
+  
+  <rect x="28" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#4ade80" stroke-opacity="0.45"/>
+  <rect x="28" y="142" width="137" height="5" rx="2.5" fill="#4ade80" fill-opacity="0.85"/>
+  <text x="40" y="168" fill="#4ade80" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 01</text>
+  <text x="40" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">添加订阅分组</text>
+  
+  <text x="40" y="228" fill="#94a3b8" font-family="sans-serif" font-size="10.5">点击左上角菜单 →…</text>
+  <text x="40" y="246" fill="#94a3b8" font-family="sans-serif" font-size="10.5">订阅分组设置」→ 右…</text>
+  <circle cx="149" cy="280" r="3.5" fill="#4ade80" fill-opacity="0.7"/>
+  <path d="M167 222 L175 222" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="177" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <rect x="177" y="142" width="137" height="5" rx="2.5" fill="#22d3ee" fill-opacity="0.85"/>
+  <text x="189" y="168" fill="#22d3ee" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 02</text>
+  <text x="189" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">更新订阅拉取全部…</text>
+  <text x="189" y="214" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">点</text>
+  <text x="189" y="242" fill="#94a3b8" font-family="sans-serif" font-size="10.5">返回主界面点击右上…</text>
+  <text x="189" y="260" fill="#94a3b8" font-family="sans-serif" font-size="10.5">三点菜单，选择「更新…</text>
+  <circle cx="298" cy="280" r="3.5" fill="#22d3ee" fill-opacity="0.7"/>
+  <path d="M316 222 L324 222" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="326" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#4ade80" stroke-opacity="0.45"/>
+  <rect x="326" y="142" width="137" height="5" rx="2.5" fill="#4ade80" fill-opacity="0.85"/>
+  <text x="338" y="168" fill="#4ade80" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 03</text>
+  <text x="338" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">配置绕过大陆分流…</text>
+  <text x="338" y="214" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">则</text>
+  <text x="338" y="242" fill="#94a3b8" font-family="sans-serif" font-size="10.5">进入左上角「设置 …</text>
+  <text x="338" y="260" fill="#94a3b8" font-family="sans-serif" font-size="10.5">路由设置 → 预定义…</text>
+  <circle cx="447" cy="280" r="3.5" fill="#4ade80" fill-opacity="0.7"/>
+  <path d="M465 222 L473 222" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="475" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <rect x="475" y="142" width="137" height="5" rx="2.5" fill="#22d3ee" fill-opacity="0.85"/>
+  <text x="487" y="168" fill="#22d3ee" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 04</text>
+  <text x="487" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">真连接测速并启动…</text>
+  <text x="487" y="214" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">接</text>
+  <text x="487" y="242" fill="#94a3b8" font-family="sans-serif" font-size="10.5">点击右上角三点执行…</text>
+  <text x="487" y="260" fill="#94a3b8" font-family="sans-serif" font-size="10.5">测试全部配置真连接」…</text>
+  <circle cx="596" cy="280" r="3.5" fill="#22d3ee" fill-opacity="0.7"/>
+  
+  <rect x="28" y="310" width="584" height="28" rx="8" fill="#0d1424" fill-opacity="0.85" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <text x="42" y="328" fill="#4ade80" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">PLATFORM: Android</text>
+  <text x="598" y="328" text-anchor="end" fill="#22d3ee" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">新手友好 · 约 5 分钟</text>
+</svg>

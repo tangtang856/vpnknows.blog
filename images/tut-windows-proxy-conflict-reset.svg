@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Windows 关闭代理后断网与端口冲突一键重置教程 图解封面">
+  <defs>
+    <linearGradient id="tut-5-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091519"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <radialGradient id="tut-5-glow" cx="85%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tut-5-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="tut-5-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="tut-5-pat" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="18" cy="18" r="13" fill="none" stroke="#2dd4bf" stroke-opacity="0.1" stroke-width="1"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#tut-5-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-5-pat)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-5-glow)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#2dd4bf" stroke-opacity="0.24"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 22)"><rect x="0" y="0" width="9" height="9" rx="1.5" fill="#2dd4bf"/><rect x="11" y="0" width="9" height="9" rx="1.5" fill="#2dd4bf" fill-opacity="0.72"/><rect x="0" y="11" width="9" height="9" rx="1.5" fill="#2dd4bf" fill-opacity="0.72"/><rect x="11" y="11" width="9" height="9" rx="1.5" fill="#2dd4bf" fill-opacity="0.5"/></g>
+  <rect x="58" y="21" width="198" height="22" rx="11" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.38"/>
+  <text x="70" y="36" fill="#2dd4bf" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">TUTORIAL #05 · Windows</text>
+  <text x="612" y="36" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-12-21</text>
+
+  <!-- Unique Tutorial Title -->
+  <text x="28" y="74" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">Windows</text>
+  <text x="28" y="102" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">关闭代理后断网与端口冲突一键重置教程</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="url(#tut-5-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+
+  
+  <rect x="28" y="140" width="286" height="68" rx="11" fill="#0d1424" fill-opacity="0.9" stroke="#2dd4bf" stroke-opacity="0.38"/>
+  <rect x="40" y="154" width="32" height="40" rx="7" fill="#2dd4bf" fill-opacity="0.16"/>
+  <text x="56" y="179" text-anchor="middle" fill="#2dd4bf" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="800">01</text>
+  <text x="84" y="170" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">关闭 Windows 系统手动…</text>
+  <text x="84" y="190" fill="#94a3b8" font-family="sans-serif" font-size="10">打开「设置 → 网络和 Interne…</text>
+  <rect x="326" y="140" width="286" height="68" rx="11" fill="#0d1424" fill-opacity="0.9" stroke="#a78bfa" stroke-opacity="0.38"/>
+  <rect x="338" y="154" width="32" height="40" rx="7" fill="#a78bfa" fill-opacity="0.16"/>
+  <text x="354" y="179" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="800">02</text>
+  <text x="382" y="170" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">重置 WinHTTP 底层代理…</text>
+  <text x="382" y="190" fill="#94a3b8" font-family="sans-serif" font-size="10">右键开始菜单打开管理员终端（Power…</text>
+  <rect x="28" y="218" width="286" height="68" rx="11" fill="#0d1424" fill-opacity="0.9" stroke="#a78bfa" stroke-opacity="0.38"/>
+  <rect x="40" y="232" width="32" height="40" rx="7" fill="#a78bfa" fill-opacity="0.16"/>
+  <text x="56" y="257" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="800">03</text>
+  <text x="84" y="248" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">排查冲突进程与端口占用</text>
+  <text x="84" y="268" fill="#94a3b8" font-family="sans-serif" font-size="10">在任务管理器结束残留的旧版代理内核进程…</text>
+  <rect x="326" y="218" width="286" height="68" rx="11" fill="#0d1424" fill-opacity="0.9" stroke="#2dd4bf" stroke-opacity="0.38"/>
+  <rect x="338" y="232" width="32" height="40" rx="7" fill="#2dd4bf" fill-opacity="0.16"/>
+  <text x="354" y="257" text-anchor="middle" fill="#2dd4bf" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="800">04</text>
+  <text x="382" y="248" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">刷新本地 DNS 缓存并验证恢复</text>
+  <text x="382" y="268" fill="#94a3b8" font-family="sans-serif" font-size="10">执行 `ipconfig /flush…</text>
+  <!-- Bottom Progress Signal Bar -->
+  <rect x="28" y="300" width="584" height="34" rx="10" fill="#0d1424" fill-opacity="0.9" stroke="#2dd4bf" stroke-opacity="0.28"/>
+  <rect x="38" y="311" width="128" height="12" rx="6" fill="url(#tut-5-grad)"/>
+  <rect x="174" y="311" width="128" height="12" rx="6" fill="#a78bfa" fill-opacity="0.55"/>
+  <rect x="310" y="311" width="128" height="12" rx="6" fill="#2dd4bf" fill-opacity="0.38"/>
+  <text x="598" y="321" text-anchor="end" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">GUIDE #进阶排错 · 约 4 分钟</text>
+</svg>

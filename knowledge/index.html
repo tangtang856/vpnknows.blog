@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>知识库：机场节点、代理协议、线路架构与安全隐私专题 | VPNKnows</title>
+  <meta name="description" content="按基础概念、协议原理、线路与节点、安全隐私和常见问题五大主题分类整理的机场节点与 VPN 知识库。">
+  <meta name="keywords" content="机场推荐与VPN推荐,机场节点,VPN知识">
+  <link rel="canonical" href="https://vpnknows.blog/knowledge/">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="VPNKnows 机场节点与 VPN 知识站 RSS" href="../rss.xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <meta name="theme-color" content="#080b12">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta property="og:site_name" content="VPNKnows 机场节点与 VPN 知识站">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="知识库：机场节点、代理协议、线路架构与安全隐私专题 | VPNKnows">
+  <meta property="og:description" content="按基础概念、协议原理、线路与节点、安全隐私和常见问题五大主题分类整理的机场节点与 VPN 知识库。">
+  <meta property="og:url" content="https://vpnknows.blog/knowledge/">
+  <meta property="og:image" content="https://vpnknows.blog/images/og-default.png">
+  <meta property="og:image:alt" content="知识库：机场节点、代理协议、线路架构与安全隐私专题 | VPNKnows">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="知识库：机场节点、代理协议、线路架构与安全隐私专题 | VPNKnows">
+  <meta name="twitter:description" content="按基础概念、协议原理、线路与节点、安全隐私和常见问题五大主题分类整理的机场节点与 VPN 知识库。">
+  <meta name="twitter:image" content="https://vpnknows.blog/images/og-default.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://vpnknows.blog/"},{"@type":"ListItem","position":2,"name":"知识库","item":"https://vpnknows.blog/knowledge/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"知识库：机场节点、代理协议、线路架构与安全隐私专题 | VPNKnows","description":"按基础概念、协议原理、线路与节点、安全隐私和常见问题五大主题分类整理的机场节点与 VPN 知识库。","url":"https://vpnknows.blog/knowledge/","inLanguage":"zh-CN","mainEntity":{"@type":"ItemList","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"name":"机场节点与 VPN 常见问题汇总（FAQ）：订阅、速度与选型答疑","url":"https://vpnknows.blog/knowledge/airport-vpn-common-questions-faq.html","description":"整理了订阅更新失败、测速延迟与实际速度不符、国内网站变慢、多设备并发限制及机场与 VPN 选型等高频排查思路。"},{"@type":"ListItem","position":2,"name":"VLESS、Trojan、Hysteria2 与 WireGuard 有什么区别？主流协议通俗对比","url":"https://vpnknows.blog/knowledge/vless-trojan-hysteria2-wireguard-comparison.html","description":"VLESS 与 Trojan 擅长伪装与稳定传输，Hysteria2 基于 QUIC 在高丢包弱网下提速明显（如隐形人、大佬云支持），而 WireGuard 则是商业 VPN 的主流协议。"},{"@type":"ListItem","position":3,"name":"什么是机场节点、订阅链接与流量倍率？新手入门必读","url":"https://vpnknows.blog/knowledge/what-is-airport-node-and-subscription.html","description":"「机场」指提供多地区代理节点的服务平台，「订阅链接」用于把节点列表自动同步到客户端，「流量倍率」决定使用特定高成本节点时的流量扣除比例。"},{"@type":"ListItem","position":4,"name":"直连、中转与 IPLC/IEPL 专线有什么区别？节点线路架构入门","url":"https://vpnknows.blog/knowledge/direct-relay-iplc-iepl-line-types.html","description":"直连成本最低但晚高峰易拥堵；公网中转通过国内优质机房优化路由，性价比突出；IPLC/IEPL 专线走跨境内网通道，延迟低且最稳。"},{"@type":"ListItem","position":5,"name":"DNS 泄漏与隐私保护实用指南：如何检查自己的连接是否安全","url":"https://vpnknows.blog/knowledge/dns-leak-and-privacy-protection-guide.html","description":"即使已开启 VPN 或代理节点，若域名解析仍走本地明文 DNS 就可能发生 DNS 泄漏。开启客户端内置安全 DNS、Fake-IP 或 Kill Switch 可有效降低风险。"}]}}</script>
+</head>
+<body>
+  <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="dock-wrap">
+    <header class="floating-dock">
+      <a class="dock-brand" href="../index.html" aria-label="VPNKnows 机场节点与 VPN 知识站 首页">
+        <span class="dock-logo" aria-hidden="true">VK</span>
+        <span>VPNKnows</span>
+      </a>
+      <nav class="dock-nav" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="../airports/index.html">机场推荐</a>
+          <a href="../vpns/index.html">VPN 推荐</a>
+          <a href="../rankings/index.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="index.html" aria-current="page">知识库</a>
+          <a href="../tutorials/index.html">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+          <a href="../categories/index.html">分类归档</a>
+      </nav>
+      <div class="dock-actions">
+        <button type="button" class="dock-btn dock-contact-btn" data-open-contact aria-haspopup="dialog" aria-controls="contact-modal" aria-label="联络我们（Gmail 与 Telegram）">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span>联络我们</span>
+        </button>
+        <a class="dock-btn" href="../search.html" aria-label="站内搜索">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5" stroke-linecap="round"></path>
+          </svg>
+          <span>搜索</span>
+        </a>
+        <button type="button" class="dock-btn dock-menu-btn" id="dock-menu-btn" aria-expanded="false" aria-controls="mobile-panel" aria-label="打开导航菜单">
+          <span>菜单</span>
+        </button>
+      </div>
+    </header>
+    <div class="mobile-panel" id="mobile-panel">
+      <nav aria-label="移动端主导航">
+        <ul class="mobile-grid-nav">
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="../airports/index.html">机场推荐</a></li>
+          <li><a href="../vpns/index.html">VPN 推荐</a></li>
+          <li><a href="../rankings/index.html">机场排行</a></li>
+          <li><a href="../reviews/index.html">机场测评</a></li>
+          <li><a href="index.html" aria-current="page">知识库</a></li>
+          <li><a href="../tutorials/index.html">使用教程</a></li>
+          <li><a href="../blog/index.html">博客文章</a></li>
+          <li><a href="../categories/index.html">分类归档</a></li>
+          <li><a href="../about.html">关于本站</a></li>
+          <li><a href="../contact.html">联系我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content" class="page-main">
+    <div class="container">
+
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><span aria-current="page">知识库</span></li>
+        </ol>
+      </nav>
+      <section class="banner-header">
+        <span class="signal-pill">SECTION 05 · 分类知识库</span>
+        <h1>机场节点与 VPN 知识库：按主题系统梳理核心原理</h1>
+        <p>覆盖基础概念、协议原理、线路架构、DNS 防泄漏与高频排错 FAQ，帮助你读懂 15 家机场的参数与协议差异。</p>
+        <div class="pill-list"><a class="pill-link" href="#topic-basics">基础概念</a>
+          <a class="pill-link" href="#topic-protocols">协议原理</a>
+          <a class="pill-link" href="#topic-routing">线路与节点</a>
+          <a class="pill-link" href="#topic-security">安全与隐私</a>
+          <a class="pill-link" href="#topic-faq">常见问题</a></div>
+      </section>
+      
+      <section class="section-block" id="topic-basics" aria-labelledby="heading-basics">
+        <div class="section-bar"><div><span class="section-tag">TOPIC 01</span><h2 id="heading-basics" style="margin-bottom:0">基础概念</h2><p>理解 VPN、机场、代理订阅、节点倍率与流量计费等入门术语。</p></div><span class="chip chip-muted">1 篇条目</span></div>
+        <div class="grid-2"><article class="cyber-card">
+          <a href="what-is-airport-node-and-subscription.html" class="cyber-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/section-knowledge.svg" alt="机场节点、订阅链接与规则分流基础概念示意图" width="640" height="360" loading="lazy" decoding="async">
+          </a>
+          <div class="cyber-body">
+            <div class="cyber-meta">
+              <span class="chip">知识库</span>
+              
+              
+              
+              <time datetime="2026-12-19">2026-12-19</time>
+            </div>
+            <h3 class="cyber-title"><a href="what-is-airport-node-and-subscription.html">什么是机场节点、订阅链接与流量倍率？新手入门必读</a></h3>
+            <p class="cyber-excerpt">「机场」指提供多地区代理节点的服务平台，「订阅链接」用于把节点列表自动同步到客户端，「流量倍率」决定使用特定高成本节点时的流量扣除比例。</p>
+            <div class="cyber-foot">
+              <span style="color:var(--ink-muted)">#基础概念 #机场节点</span>
+              <span>
+                
+                <a href="what-is-airport-node-and-subscription.html" style="font-weight:600">查阅知识条目 →</a>
+              </span>
+            </div>
+          </div>
+        </article></div>
+      </section>
+
+      <section class="section-block" id="topic-protocols" aria-labelledby="heading-protocols">
+        <div class="section-bar"><div><span class="section-tag">TOPIC 02</span><h2 id="heading-protocols" style="margin-bottom:0">协议原理</h2><p>了解 Shadowsocks、VLESS、Trojan、Hysteria2 与 WireGuard 的差异。</p></div><span class="chip chip-muted">1 篇条目</span></div>
+        <div class="grid-2"><article class="cyber-card">
+          <a href="vless-trojan-hysteria2-wireguard-comparison.html" class="cyber-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/cover-protocol-guide.svg" alt="VLESS、Trojan、Hysteria2 与 WireGuard 主流传输协议对比示意图" width="640" height="360" loading="lazy" decoding="async">
+          </a>
+          <div class="cyber-body">
+            <div class="cyber-meta">
+              <span class="chip">知识库</span>
+              
+              
+              
+              <time datetime="2026-12-20">2026-12-20</time>
+            </div>
+            <h3 class="cyber-title"><a href="vless-trojan-hysteria2-wireguard-comparison.html">VLESS、Trojan、Hysteria2 与 WireGuard 有什么区别？主流协议通俗对比</a></h3>
+            <p class="cyber-excerpt">VLESS 与 Trojan 擅长伪装与稳定传输，Hysteria2 基于 QUIC 在高丢包弱网下提速明显（如隐形人、大佬云支持），而 WireGuard 则是商业 VPN 的主流协议。</p>
+            <div class="cyber-foot">
+              <span style="color:var(--ink-muted)">#协议原理 #VLESS</span>
+              <span>
+                
+                <a href="vless-trojan-hysteria2-wireguard-comparison.html" style="font-weight:600">查阅知识条目 →</a>
+              </span>
+            </div>
+          </div>
+        </article></div>
+      </section>
+
+      <section class="section-block" id="topic-routing" aria-labelledby="heading-routing">
+        <div class="section-bar"><div><span class="section-tag">TOPIC 03</span><h2 id="heading-routing" style="margin-bottom:0">线路与节点</h2><p>拆解直连、中转、IPLC/IEPL 专线、原生 IP 与流媒体解锁机制。</p></div><span class="chip chip-muted">1 篇条目</span></div>
+        <div class="grid-2"><article class="cyber-card">
+          <a href="direct-relay-iplc-iepl-line-types.html" class="cyber-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/section-knowledge.svg" alt="直连、中转与 IPLC/IEPL 专线网络路径对比示意图" width="640" height="360" loading="lazy" decoding="async">
+          </a>
+          <div class="cyber-body">
+            <div class="cyber-meta">
+              <span class="chip">知识库</span>
+              
+              
+              
+              <time datetime="2026-12-17">2026-12-17</time>
+            </div>
+            <h3 class="cyber-title"><a href="direct-relay-iplc-iepl-line-types.html">直连、中转与 IPLC/IEPL 专线有什么区别？节点线路架构入门</a></h3>
+            <p class="cyber-excerpt">直连成本最低但晚高峰易拥堵；公网中转通过国内优质机房优化路由，性价比突出；IPLC/IEPL 专线走跨境内网通道，延迟低且最稳。</p>
+            <div class="cyber-foot">
+              <span style="color:var(--ink-muted)">#线路与节点 #IPLC专线</span>
+              <span>
+                
+                <a href="direct-relay-iplc-iepl-line-types.html" style="font-weight:600">查阅知识条目 →</a>
+              </span>
+            </div>
+          </div>
+        </article></div>
+      </section>
+
+      <section class="section-block" id="topic-security" aria-labelledby="heading-security">
+        <div class="section-bar"><div><span class="section-tag">TOPIC 04</span><h2 id="heading-security" style="margin-bottom:0">安全与隐私</h2><p>DNS 泄漏防护、无日志审计、公共 Wi-Fi 安全与客户端权限管理。</p></div><span class="chip chip-muted">1 篇条目</span></div>
+        <div class="grid-2"><article class="cyber-card">
+          <a href="dns-leak-and-privacy-protection-guide.html" class="cyber-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/section-vpns.svg" alt="DNS 泄漏防护与加密连接安全检查示意图" width="640" height="360" loading="lazy" decoding="async">
+          </a>
+          <div class="cyber-body">
+            <div class="cyber-meta">
+              <span class="chip">知识库</span>
+              
+              
+              
+              <time datetime="2026-12-16">2026-12-16</time>
+            </div>
+            <h3 class="cyber-title"><a href="dns-leak-and-privacy-protection-guide.html">DNS 泄漏与隐私保护实用指南：如何检查自己的连接是否安全</a></h3>
+            <p class="cyber-excerpt">即使已开启 VPN 或代理节点，若域名解析仍走本地明文 DNS 就可能发生 DNS 泄漏。开启客户端内置安全 DNS、Fake-IP 或 Kill Switch 可有效降低风险。</p>
+            <div class="cyber-foot">
+              <span style="color:var(--ink-muted)">#安全与隐私 #DNS泄漏</span>
+              <span>
+                
+                <a href="dns-leak-and-privacy-protection-guide.html" style="font-weight:600">查阅知识条目 →</a>
+              </span>
+            </div>
+          </div>
+        </article></div>
+      </section>
+
+      <section class="section-block" id="topic-faq" aria-labelledby="heading-faq">
+        <div class="section-bar"><div><span class="section-tag">TOPIC 05</span><h2 id="heading-faq" style="margin-bottom:0">常见问题</h2><p>解答订阅更新失败、节点测速偏低、账号共享风险等高频疑问。</p></div><span class="chip chip-muted">1 篇条目</span></div>
+        <div class="grid-2"><article class="cyber-card">
+          <a href="airport-vpn-common-questions-faq.html" class="cyber-media" tabindex="-1" aria-hidden="true">
+            <img src="../images/section-knowledge.svg" alt="机场与 VPN 常见问题快速排错索引图" width="640" height="360" loading="lazy" decoding="async">
+          </a>
+          <div class="cyber-body">
+            <div class="cyber-meta">
+              <span class="chip">知识库</span>
+              
+              
+              
+              <time datetime="2026-12-23">2026-12-23</time>
+            </div>
+            <h3 class="cyber-title"><a href="airport-vpn-common-questions-faq.html">机场节点与 VPN 常见问题汇总（FAQ）：订阅、速度与选型答疑</a></h3>
+            <p class="cyber-excerpt">整理了订阅更新失败、测速延迟与实际速度不符、国内网站变慢、多设备并发限制及机场与 VPN 选型等高频排查思路。</p>
+            <div class="cyber-foot">
+              <span style="color:var(--ink-muted)">#常见问题 #FAQ</span>
+              <span>
+                
+                <a href="airport-vpn-common-questions-faq.html" style="font-weight:600">查阅知识条目 →</a>
+              </span>
+            </div>
+          </div>
+        </article></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">VPNKnows 机场节点与 VPN 知识站</div>
+          <p style="font-size:0.86rem">专注整理 15 家主流机场价格与流量测评、100 篇深度文章与 30 篇全平台实操教程，帮助普通读者按场景做出理性选择。</p>
+          <p style="font-size:0.82rem;color:var(--ink-muted);margin-bottom:0">本站所列各品牌套餐价格、流量与解锁状态均可能随服务商调整而变化，请以页面标注的核验日期及对应官网最新公示为准。</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Recommendations</div>
+          <ul class="footer-links">
+            <li><a href="../airports/index.html">机场推荐</a></li>
+            <li><a href="../vpns/index.html">VPN 推荐</a></li>
+            <li><a href="../rankings/index.html">15 家机场排行</a></li>
+            <li><a href="../reviews/index.html">全部品牌测评</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Knowledge &amp; Guides</div>
+          <ul class="footer-links">
+            <li><a href="index.html">知识库</a></li>
+            <li><a href="../tutorials/index.html">使用教程（30篇）</a></li>
+            <li><a href="../blog/index.html">博客文章（100篇）</a></li>
+            <li><a href="../categories/index.html">分类与归档</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Site Utility</div>
+          <ul class="footer-links">
+            <li><a href="../search.html">站内搜索</a></li>
+            <li><a href="../about.html">关于本站</a></li>
+            <li><a href="../contact.html">联系我们</a></li>
+            <li><a href="../privacy.html">隐私说明</a></li>
+            <li><a href="../sitemap.xml">站点地图</a></li>
+            <li><a href="../rss.xml">RSS 订阅</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 VPNKnows (vpnknows.blog). All rights reserved.</span>
+        <span>Gmail：<a href="mailto:xintangtang888@gmail.com">xintangtang888@gmail.com</a> · Telegram：<a href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">@xintangtang</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="quick-float" aria-label="快捷阅读跳转">
+    
+    <button type="button" class="float-pill float-pill-top" id="back-to-top" aria-label="返回页面顶部">↑ 顶部</button>
+  </div>
+
+  <script src="../js/main.js" defer></script>
+
+</body>
+</html>

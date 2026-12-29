@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0b0f1a"/>
+  <rect x="28" y="28" width="584" height="304" rx="12" fill="#101522" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="56" y="70" font-family="sans-serif" font-size="22" font-weight="700" fill="#f1f5f9">客户端订阅导入与规则分流流程</text>
+  <g transform="translate(56,108)" font-family="sans-serif">
+    <rect width="156" height="174" rx="10" fill="#161d2f" stroke="#22d3ee" stroke-opacity="0.4"/>
+    <text x="18" y="34" font-family="monospace" font-size="12" font-weight="700" fill="#22d3ee">STEP 01</text>
+    <text x="18" y="66" font-size="16" font-weight="700" fill="#f1f5f9">获取订阅链接</text>
+    <text x="18" y="100" font-size="12" fill="#94a3b8">复制服务商提供的</text>
+    <text x="18" y="120" font-size="12" fill="#94a3b8">Clash / Sing-box</text>
+    <text x="18" y="140" font-size="12" fill="#94a3b8">标准订阅地址</text>
+
+    <path d="M164 86 L186 86" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round"/>
+
+    <rect x="192" width="156" height="174" rx="10" fill="#161d2f" stroke="#a78bfa" stroke-opacity="0.4"/>
+    <text x="210" y="34" font-family="monospace" font-size="12" font-weight="700" fill="#a78bfa">STEP 02</text>
+    <text x="210" y="66" font-size="16" font-weight="700" fill="#f1f5f9">配置规则模式</text>
+    <text x="210" y="100" font-size="12" fill="#94a3b8">国内直连、海外代理</text>
+    <text x="210" y="120" font-size="12" fill="#94a3b8">流媒体与 AI 服务</text>
+    <text x="210" y="140" font-size="12" fill="#94a3b8">单独指定分组节点</text>
+
+    <path d="M356 86 L378 86" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round"/>
+
+    <rect x="384" width="144" height="174" rx="10" fill="#161d2f" stroke="#34d399" stroke-opacity="0.4"/>
+    <text x="402" y="34" font-family="monospace" font-size="12" font-weight="700" fill="#34d399">STEP 03</text>
+    <text x="402" y="66" font-size="16" font-weight="700" fill="#f1f5f9">测速与验漏</text>
+    <text x="402" y="100" font-size="12" fill="#94a3b8">检查真连接延迟</text>
+    <text x="402" y="120" font-size="12" fill="#94a3b8">验证 DNS 无泄漏</text>
+    <text x="402" y="140" font-size="12" fill="#94a3b8">开启定时更新</text>
+  </g>
+</svg>

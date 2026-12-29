@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Android 客户端防杀后台与电池优化保活设置教程 图解封面">
+  <defs>
+    <linearGradient id="tut-19-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e1708"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <radialGradient id="tut-19-glow" cx="85%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#a3e635" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tut-19-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a3e635"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="tut-19-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a3e635" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="tut-19-pat" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.1" fill="#a3e635" fill-opacity="0.18"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#tut-19-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-19-pat)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-19-glow)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#a3e635" stroke-opacity="0.24"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 22)"><path d="M3 10a7 7 0 0 1 14 0v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#a3e635" stroke-width="2"/><circle cx="7.5" cy="8.5" r="1.1" fill="#a3e635"/><circle cx="12.5" cy="8.5" r="1.1" fill="#a3e635"/></g>
+  <rect x="58" y="21" width="198" height="22" rx="11" fill="#a3e635" fill-opacity="0.14" stroke="#a3e635" stroke-opacity="0.38"/>
+  <text x="70" y="36" fill="#a3e635" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">TUTORIAL #19 · Android</text>
+  <text x="612" y="36" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-11-23</text>
+
+  <!-- Unique Tutorial Title -->
+  <text x="28" y="74" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">Android</text>
+  <text x="28" y="102" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">客户端防杀后台与电池优化保活设置教程</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="url(#tut-19-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+
+  
+  <rect x="28" y="138" width="386" height="196" rx="14" fill="#0d1424" fill-opacity="0.88" stroke="#94a3b8" stroke-opacity="0.2"/>
+  <line x1="52" y1="164" x2="52" y2="296" stroke="url(#tut-19-grad)" stroke-width="2.2" stroke-opacity="0.65"/>
+  
+  <circle cx="52" cy="164" r="8" fill="#0d1424" stroke="#a3e635" stroke-width="2.4"/>
+  <circle cx="52" cy="164" r="3" fill="#a3e635"/>
+  <text x="72" y="162" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">将应用电池策略设为「无限制」</text>
+  <text x="72" y="178" fill="#94a3b8" font-family="sans-serif" font-size="10">长按客户端图标 → 应用信息 → 省电策略/耗电管理 …</text>
+  <circle cx="52" cy="208" r="8" fill="#0d1424" stroke="#34d399" stroke-width="2.4"/>
+  <circle cx="52" cy="208" r="3" fill="#34d399"/>
+  <text x="72" y="206" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">开启允许自启动与关联启动</text>
+  <text x="72" y="222" fill="#94a3b8" font-family="sans-serif" font-size="10">在应用权限管理中打开自启动权限，防止系统开机或省电清理…</text>
+  <circle cx="52" cy="252" r="8" fill="#0d1424" stroke="#a3e635" stroke-width="2.4"/>
+  <circle cx="52" cy="252" r="3" fill="#a3e635"/>
+  <text x="72" y="250" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">在多任务界面锁定应用卡片</text>
+  <text x="72" y="266" fill="#94a3b8" font-family="sans-serif" font-size="10">呼出最近任务列表，锁定代理客户端，避免一键清理内存时被…</text>
+  <circle cx="52" cy="296" r="8" fill="#0d1424" stroke="#34d399" stroke-width="2.4"/>
+  <circle cx="52" cy="296" r="3" fill="#34d399"/>
+  <text x="72" y="294" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">保持通知栏常驻提醒开启</text>
+  <text x="72" y="310" fill="#94a3b8" font-family="sans-serif" font-size="10">不要彻底屏蔽客户端的前台服务通知，该通知是安卓系统保护…</text>
+
+  <!-- Right Spec Cards -->
+  <rect x="428" y="138" width="184" height="60" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#a3e635" stroke-opacity="0.4"/>
+  <text x="444" y="160" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">DIFFICULTY</text>
+  <text x="444" y="185" fill="#a3e635" font-family="sans-serif" font-size="16" font-weight="800">新手友好</text>
+
+  <rect x="428" y="206" width="184" height="60" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.35"/>
+  <text x="444" y="228" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">ESTIMATED TIME</text>
+  <text x="444" y="253" fill="#34d399" font-family="sans-serif" font-size="16" font-weight="800">约 4 分钟</text>
+
+  <rect x="428" y="274" width="184" height="60" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#94a3b8" stroke-opacity="0.2"/>
+  <text x="444" y="296" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">TAGS</text>
+  <text x="444" y="320" fill="#e2e8f0" font-family="sans-serif" font-size="11.5" font-weight="600">Android · 后台保活</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="iOS 与 Android 手机端节点订阅配置与省电分流快速教程 图解封面">
+  <defs>
+    <linearGradient id="tut-10-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071714"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <radialGradient id="tut-10-glow" cx="15%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tut-10-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="tut-10-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="tut-10-pat" width="32" height="28" patternUnits="userSpaceOnUse"><path d="M8 2 L24 2 L30 14 L24 26 L8 26 L2 14 Z" fill="none" stroke="#34d399" stroke-opacity="0.11" stroke-width="1"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#tut-10-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-10-pat)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-10-glow)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#34d399" stroke-opacity="0.24"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 22)"><rect x="4" y="0" width="12" height="20" rx="3" fill="none" stroke="#34d399" stroke-width="2"/><line x1="8" y1="16.5" x2="12" y2="16.5" stroke="#34d399" stroke-width="1.8" stroke-linecap="round"/></g>
+  <rect x="58" y="21" width="158" height="22" rx="11" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.38"/>
+  <text x="70" y="36" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">TUTORIAL #10 · iOS</text>
+  <text x="612" y="36" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-12-11</text>
+
+  <!-- Unique Tutorial Title -->
+  <text x="28" y="74" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">iOS 与 Android</text>
+  <text x="28" y="102" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">手机端节点订阅配置与省电分流快速教程</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="url(#tut-10-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+
+  
+  <rect x="28" y="140" width="286" height="68" rx="11" fill="#0d1424" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.38"/>
+  <rect x="40" y="154" width="32" height="40" rx="7" fill="#34d399" fill-opacity="0.16"/>
+  <text x="56" y="179" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="800">01</text>
+  <text x="84" y="170" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">添加订阅并拉取节点</text>
+  <text x="84" y="190" fill="#94a3b8" font-family="sans-serif" font-size="10">在客户端点击添加订阅（Subscrib…</text>
+  <rect x="326" y="140" width="286" height="68" rx="11" fill="#0d1424" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.38"/>
+  <rect x="338" y="154" width="32" height="40" rx="7" fill="#22d3ee" fill-opacity="0.16"/>
+  <text x="354" y="179" text-anchor="middle" fill="#22d3ee" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="800">02</text>
+  <text x="382" y="170" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">全局路由改为「配置/规则」模式</text>
+  <text x="382" y="190" fill="#94a3b8" font-family="sans-serif" font-size="10">确保路由模式为 Config/Rule…</text>
+  <rect x="28" y="218" width="286" height="68" rx="11" fill="#0d1424" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.38"/>
+  <rect x="40" y="232" width="32" height="40" rx="7" fill="#22d3ee" fill-opacity="0.16"/>
+  <text x="56" y="257" text-anchor="middle" fill="#22d3ee" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="800">03</text>
+  <text x="84" y="248" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">测速挑选稳定亚太节点</text>
+  <text x="84" y="268" fill="#94a3b8" font-family="sans-serif" font-size="10">执行连通性测试后优先选定延迟低、倍率为…</text>
+  <rect x="326" y="218" width="286" height="68" rx="11" fill="#0d1424" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.38"/>
+  <rect x="338" y="232" width="32" height="40" rx="7" fill="#34d399" fill-opacity="0.16"/>
+  <text x="354" y="257" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="800">04</text>
+  <text x="382" y="248" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">配置定时更新与安卓电池放行</text>
+  <text x="382" y="268" fill="#94a3b8" font-family="sans-serif" font-size="10">开启每日自动更新订阅；安卓手机将客户端…</text>
+  <!-- Bottom Progress Signal Bar -->
+  <rect x="28" y="300" width="584" height="34" rx="10" fill="#0d1424" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.28"/>
+  <rect x="38" y="311" width="128" height="12" rx="6" fill="url(#tut-10-grad)"/>
+  <rect x="174" y="311" width="128" height="12" rx="6" fill="#22d3ee" fill-opacity="0.55"/>
+  <rect x="310" y="311" width="128" height="12" rx="6" fill="#34d399" fill-opacity="0.38"/>
+  <text x="598" y="321" text-anchor="end" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">GUIDE #新手友好 · 约 5 分钟</text>
+</svg>

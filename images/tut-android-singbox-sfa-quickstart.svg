@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Android Sing-box (SFA) 客户端配置教程：新一代高性能内核上手 图解封面">
+  <defs>
+    <linearGradient id="tut-17-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141508"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <radialGradient id="tut-17-glow" cx="85%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tut-17-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="tut-17-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="tut-17-pat" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="18" cy="18" r="13" fill="none" stroke="#fbbf24" stroke-opacity="0.1" stroke-width="1"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#tut-17-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-17-pat)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-17-glow)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#fbbf24" stroke-opacity="0.24"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 22)"><path d="M3 10a7 7 0 0 1 14 0v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="#fbbf24" stroke-width="2"/><circle cx="7.5" cy="8.5" r="1.1" fill="#fbbf24"/><circle cx="12.5" cy="8.5" r="1.1" fill="#fbbf24"/></g>
+  <rect x="58" y="21" width="198" height="22" rx="11" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.38"/>
+  <text x="70" y="36" fill="#fbbf24" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">TUTORIAL #17 · Android</text>
+  <text x="612" y="36" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-11-27</text>
+
+  <!-- Unique Tutorial Title -->
+  <text x="28" y="74" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">Android Sing-box (SFA)</text>
+  <text x="28" y="102" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">客户端配置教程：新一代高性能内核上手</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="url(#tut-17-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+
+  
+  <rect x="28" y="148" width="318" height="36" rx="9" fill="#0d1424" fill-opacity="0.9" stroke="#fbbf24" stroke-opacity="0.35"/>
+  <circle cx="48" cy="166" r="10" fill="#fbbf24" fill-opacity="0.18"/>
+  <text x="48" y="170" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">1</text>
+  <text x="68" y="170" fill="#f1f5f9" font-family="sans-serif" font-size="11.5" font-weight="600">新建远程 Profile</text>
+  <rect x="28" y="192" width="318" height="36" rx="9" fill="#0d1424" fill-opacity="0.9" stroke="#4ade80" stroke-opacity="0.35"/>
+  <circle cx="48" cy="210" r="10" fill="#4ade80" fill-opacity="0.18"/>
+  <text x="48" y="214" text-anchor="middle" fill="#4ade80" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">2</text>
+  <text x="68" y="214" fill="#f1f5f9" font-family="sans-serif" font-size="11.5" font-weight="600">开启定时自动更新</text>
+  <rect x="28" y="236" width="318" height="36" rx="9" fill="#0d1424" fill-opacity="0.9" stroke="#4ade80" stroke-opacity="0.35"/>
+  <circle cx="48" cy="254" r="10" fill="#4ade80" fill-opacity="0.18"/>
+  <text x="48" y="258" text-anchor="middle" fill="#4ade80" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">3</text>
+  <text x="68" y="258" fill="#f1f5f9" font-family="sans-serif" font-size="11.5" font-weight="600">在 Dashboard 启动服务</text>
+  <rect x="28" y="280" width="318" height="36" rx="9" fill="#0d1424" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.35"/>
+  <circle cx="48" cy="298" r="10" fill="#34d399" fill-opacity="0.18"/>
+  <text x="48" y="302" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">4</text>
+  <text x="68" y="302" fill="#f1f5f9" font-family="sans-serif" font-size="11.5" font-weight="600">切换节点组并核查连接</text>
+  <!-- Right Mock Terminal -->
+  <rect x="362" y="142" width="250" height="190" rx="12" fill="#070b14" stroke="#fbbf24" stroke-opacity="0.38"/>
+  <rect x="362" y="142" width="250" height="28" rx="12" fill="#111827"/>
+  <circle cx="380" cy="156" r="4" fill="#fb7185"/>
+  <circle cx="394" cy="156" r="4" fill="#fbbf24"/>
+  <circle cx="408" cy="156" r="4" fill="#34d399"/>
+  <text x="498" y="160" text-anchor="middle" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="9.5">config-check.sh</text>
+  <text x="378" y="192" fill="#fbbf24" font-family="ui-monospace,Consolas,monospace" font-size="10">$ profile --verify</text>
+  <text x="378" y="212" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">mode: <tspan fill="#4ade80">Rule (Smart)</tspan></text>
+  <text x="378" y="232" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">target: <tspan fill="#e2e8f0">Android</tspan></text>
+  <text x="378" y="252" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">eta: <tspan fill="#fbbf24">约 6 分钟</tspan></text>
+  <line x1="378" y1="268" x2="596" y2="268" stroke="#1e293b"/>
+  <rect x="378" y="280" width="218" height="36" rx="7" fill="#fbbf24" fill-opacity="0.1"/>
+  <text x="390" y="302" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">✓ 4 STEPS VERIFIED READY</text>
+</svg>

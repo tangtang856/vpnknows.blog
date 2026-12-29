@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLESS、Trojan、Hysteria2、WireGuard 协议区别详解 | VPNKnows</title>
+  <meta name="description" content="通俗拆解 Shadowsocks、VLESS、Trojan、Hysteria2 与 WireGuard 五种常见代理与 VPN 协议的设计特点、速度表现与适用场景。">
+  <meta name="keywords" content="协议原理,VLESS,Trojan,Hysteria2,WireGuard,机场推荐与VPN推荐">
+  <link rel="canonical" href="https://vpnknows.blog/knowledge/vless-trojan-hysteria2-wireguard-comparison.html">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="VPNKnows 机场节点与 VPN 知识站 RSS" href="../rss.xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <meta name="theme-color" content="#080b12">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta property="og:site_name" content="VPNKnows 机场节点与 VPN 知识站">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="VLESS、Trojan、Hysteria2、WireGuard 协议区别详解 | VPNKnows">
+  <meta property="og:description" content="通俗拆解 Shadowsocks、VLESS、Trojan、Hysteria2 与 WireGuard 五种常见代理与 VPN 协议的设计特点、速度表现与适用场景。">
+  <meta property="og:url" content="https://vpnknows.blog/knowledge/vless-trojan-hysteria2-wireguard-comparison.html">
+  <meta property="og:image" content="https://vpnknows.blog/images/cover-protocol-guide.svg">
+  <meta property="og:image:alt" content="VLESS、Trojan、Hysteria2、WireGuard 协议区别详解 | VPNKnows">
+  <meta property="article:published_time" content="2026-11-15T00:00:00+08:00">
+  <meta property="article:modified_time" content="2026-12-20T00:00:00+08:00">
+  <meta property="article:section" content="知识库">
+  <meta property="article:tag" content="协议原理">
+  <meta property="article:tag" content="VLESS">
+  <meta property="article:tag" content="Trojan">
+  <meta property="article:tag" content="Hysteria2">
+  <meta property="article:tag" content="WireGuard">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VLESS、Trojan、Hysteria2、WireGuard 协议区别详解 | VPNKnows">
+  <meta name="twitter:description" content="通俗拆解 Shadowsocks、VLESS、Trojan、Hysteria2 与 WireGuard 五种常见代理与 VPN 协议的设计特点、速度表现与适用场景。">
+  <meta name="twitter:image" content="https://vpnknows.blog/images/cover-protocol-guide.svg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://vpnknows.blog/"},{"@type":"ListItem","position":2,"name":"知识库","item":"https://vpnknows.blog/knowledge/"},{"@type":"ListItem","position":3,"name":"VLESS、Trojan、Hysteria2 与 WireGuard 有什么区别？主流协议通俗对比","item":"https://vpnknows.blog/knowledge/vless-trojan-hysteria2-wireguard-comparison.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"VLESS、Trojan、Hysteria2 与 WireGuard 有什么区别？主流协议通俗对比","description":"通俗拆解 Shadowsocks、VLESS、Trojan、Hysteria2 与 WireGuard 五种常见代理与 VPN 协议的设计特点、速度表现与适用场景。","mainEntityOfPage":{"@type":"WebPage","@id":"https://vpnknows.blog/knowledge/vless-trojan-hysteria2-wireguard-comparison.html"},"image":"https://vpnknows.blog/images/cover-protocol-guide.svg","datePublished":"2026-11-15T00:00:00+08:00","dateModified":"2026-12-20T00:00:00+08:00","inLanguage":"zh-CN","author":{"@type":"Organization","name":"VPNKnows 编辑部","url":"https://vpnknows.blog"},"publisher":{"@type":"Organization","name":"VPNKnows","url":"https://vpnknows.blog","logo":{"@type":"ImageObject","url":"https://vpnknows.blog/images/favicon.svg"}},"articleSection":"知识库","keywords":"协议原理, VLESS, Trojan, Hysteria2, WireGuard"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"哪些机场支持 Hysteria2 协议？","acceptedAnswer":{"@type":"Answer","text":"在本站收录的 15 家品牌中，隐形人与大佬云均支持 Hysteria2，适合晚高峰或弱网环境下切换提速。"}}]}</script>
+</head>
+<body>
+  <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <div class="dock-wrap">
+    <header class="floating-dock">
+      <a class="dock-brand" href="../index.html" aria-label="VPNKnows 机场节点与 VPN 知识站 首页">
+        <span class="dock-logo" aria-hidden="true">VK</span>
+        <span>VPNKnows</span>
+      </a>
+      <nav class="dock-nav" aria-label="主导航">
+          <a href="../index.html">首页</a>
+          <a href="../airports/index.html">机场推荐</a>
+          <a href="../vpns/index.html">VPN 推荐</a>
+          <a href="../rankings/index.html">机场排行</a>
+          <a href="../reviews/index.html">机场测评</a>
+          <a href="index.html" aria-current="page">知识库</a>
+          <a href="../tutorials/index.html">使用教程</a>
+          <a href="../blog/index.html">博客文章</a>
+          <a href="../categories/index.html">分类归档</a>
+      </nav>
+      <div class="dock-actions">
+        <button type="button" class="dock-btn dock-contact-btn" data-open-contact aria-haspopup="dialog" aria-controls="contact-modal" aria-label="联络我们（Gmail 与 Telegram）">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span>联络我们</span>
+        </button>
+        <a class="dock-btn" href="../search.html" aria-label="站内搜索">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5" stroke-linecap="round"></path>
+          </svg>
+          <span>搜索</span>
+        </a>
+        <button type="button" class="dock-btn dock-menu-btn" id="dock-menu-btn" aria-expanded="false" aria-controls="mobile-panel" aria-label="打开导航菜单">
+          <span>菜单</span>
+        </button>
+      </div>
+    </header>
+    <div class="mobile-panel" id="mobile-panel">
+      <nav aria-label="移动端主导航">
+        <ul class="mobile-grid-nav">
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="../airports/index.html">机场推荐</a></li>
+          <li><a href="../vpns/index.html">VPN 推荐</a></li>
+          <li><a href="../rankings/index.html">机场排行</a></li>
+          <li><a href="../reviews/index.html">机场测评</a></li>
+          <li><a href="index.html" aria-current="page">知识库</a></li>
+          <li><a href="../tutorials/index.html">使用教程</a></li>
+          <li><a href="../blog/index.html">博客文章</a></li>
+          <li><a href="../categories/index.html">分类归档</a></li>
+          <li><a href="../about.html">关于本站</a></li>
+          <li><a href="../contact.html">联系我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content" class="page-main">
+    <div class="container">
+
+      <nav class="breadcrumbs" aria-label="面包屑导航">
+        <ol>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="index.html">知识库</a></li>
+          <li><span aria-current="page">VLESS、Trojan、Hysteria2 与 WireGuard 有什么区别？主流协议通俗对比</span></li>
+        </ol>
+      </nav>
+
+      <header class="banner-header">
+        <div class="cyber-meta" style="margin-bottom:0.65rem">
+          <a class="chip" href="index.html">知识库</a>
+          <a class="chip chip-violet" href="../categories/knowledge-base.html">知识库</a>
+          
+          <span class="chip chip-muted">第 2 / 5 篇</span>
+          <span class="chip chip-emerald">已核验 2026-12-20</span>
+        </div>
+        <h1>VLESS、Trojan、Hysteria2 与 WireGuard 有什么区别？主流协议通俗对比</h1>
+        <div class="meta-strip">
+          <span>作者：VPNKnows 编辑部</span>
+          <span>发布：<time datetime="2026-11-15">2026-11-15</time></span>
+          <span>更新：<time datetime="2026-12-20">2026-12-20</time></span>
+          <span>预计阅读：4 分钟</span>
+        </div>
+        <div class="tldr-box" role="note" aria-label="核心摘要">
+          <div class="tldr-head">TL;DR · 核心要点速览</div>
+          <p>VLESS 与 Trojan 擅长伪装与稳定传输，Hysteria2 基于 QUIC 在高丢包弱网下提速明显（如隐形人、大佬云支持），而 WireGuard 则是商业 VPN 的主流协议。</p>
+        </div>
+        <div class="spec-grid"><div class="spec-card"><span class="spec-label">所属主题</span><span class="spec-value">协议原理</span></div><div class="spec-card"><span class="spec-label">阅读难度</span><span class="spec-value">进阶</span></div></div>
+        
+        
+      </header>
+
+      <div class="doc-shell">
+        <aside class="toc-sidebar" aria-label="左侧目录与连读导航">
+          <nav class="panel-box" aria-label="本文目录"><div class="panel-title">Outline / 目录</div><ol class="toc-list"><li><a href="#protocol-table">主流代理与 VPN 协议对比表</a></li></ol></nav>
+          <nav class="panel-box" aria-label="侧边上下篇快捷切换">
+            <div class="panel-title">继续连读（2 / 5）</div>
+            <ol class="toc-list">
+              <li><a href="direct-relay-iplc-iepl-line-types.html" style="color:var(--cyan);font-weight:700">下一篇 → 直连、中转与 IPLC/IEPL 专线有…</a></li>
+              <li><a href="what-is-airport-node-and-subscription.html">← 上一篇：什么是机场节点、订阅链接与流量倍率？…</a></li>
+              <li><a href="index.html">返回全部知识库</a></li>
+            </ol>
+          </nav>
+          <div class="panel-box">
+            <div class="panel-title">Quick Channels</div>
+            <ol class="toc-list">
+              <li><a href="../rankings/index.html">15 家机场综合排行</a></li>
+              <li><a href="../airports/index.html">按场景机场推荐</a></li>
+              <li><a href="../reviews/index.html">15 家品牌测评库</a></li>
+              <li><a href="../tutorials/index.html">30 篇使用教程</a></li>
+              <li><a href="../blog/index.html">100 篇博客文章</a></li>
+              <li><a href="index.html">协议与线路知识库</a></li>
+            </ol>
+          </div>
+        </aside>
+
+        <article class="doc-article">
+          
+          <figure class="cover-figure">
+            <img src="../images/cover-protocol-guide.svg" alt="VLESS、Trojan、Hysteria2 与 WireGuard 主流传输协议对比示意图" width="640" height="360" loading="eager" decoding="async">
+            <figcaption>图：四种主流现代代理与 VPN 协议的核心特征速览</figcaption>
+          </figure>
+          <div class="prose">
+            <h2 id="protocol-table">主流代理与 VPN 协议对比表</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>协议名称</th><th>传输基础</th><th>核心特点</th><th>代表支持场景</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Shadowsocks</strong></td><td>TCP / UDP</td><td>极低 CPU 开销，手机端省电</td><td>IEPL/IPLC 专线机场常用</td></tr>
+            <tr><td><strong>Trojan</strong></td><td>TCP + TLS</td><td>模拟标准 HTTPS 流量，握手自然</td><td>稳定中转与专线主力协议</td></tr>
+            <tr><td><strong>VLESS</strong></td><td>TCP / XTLS</td><td>轻量无多余加密层，现代抗识别强</td><td>微风网络、浪网、萤火虫、全球云等</td></tr>
+            <tr><td><strong>Hysteria2</strong></td><td>UDP (QUIC)</td><td>弱网与高丢包环境下提速显著</td><td>隐形人、大佬云等高阶方案</td></tr>
+            <tr><td><strong>WireGuard</strong></td><td>UDP</td><td>内核级性能、极速重连</td><td>主流商业 VPN 客户端</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>延伸阅读：<a href="direct-relay-iplc-iepl-line-types.html">直连、中转与 IPLC/IEPL 专线区别</a>。</p>
+          </div>
+          
+          
+          
+      <section class="section-block" aria-labelledby="faq-heading">
+        <div class="section-bar">
+          <div>
+            <span class="section-tag">FAQ</span>
+            <h2 id="faq-heading" style="margin-bottom:0">常见问题解答</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>哪些机场支持 Hysteria2 协议？</summary>
+            <div class="faq-answer"><p style="margin-bottom:0">在本站收录的 15 家品牌中，隐形人与大佬云均支持 Hysteria2，适合晚高峰或弱网环境下切换提速。</p></div>
+          </details>
+        </div>
+      </section>
+          <aside class="internal-hub-box" aria-label="站内关联精选内链">
+            <div class="panel-title" style="margin-bottom:0.35rem;border-bottom:0;padding-bottom:0">站内精选关联阅读 · 顺藤摸瓜继续浏览</div>
+            <div class="internal-hub-grid">
+              <a class="internal-hub-link" href="../rankings/index.html"><span>15 家机场价格、流量与综合排行总表</span><span aria-hidden="true">→</span></a>
+              <a class="internal-hub-link" href="../reviews/twilight.html"><span>品牌实测 #02：暮光网络（¥20 / 月/120 GB / 月）</span><span aria-hidden="true">→</span></a>
+              <a class="internal-hub-link" href="../tutorials/clash-verge-tun-mode-guide.html"><span>配套教程：Clash Verge 开启 TUN 虚拟网卡模式教…</span><span aria-hidden="true">→</span></a>
+              <a class="internal-hub-link" href="../airports/stable-airport-selection-guide.html"><span>2026 稳定专线机场推荐与选购指南</span><span aria-hidden="true">→</span></a>
+            </div>
+          </aside>
+          <aside class="source-box" aria-label="信息来源与更新说明">
+            <p style="margin-bottom:0.4rem"><strong>更新与核验说明：</strong>本文最后更新于 2026-12-20，关键参数核验日期为 2026-12-20。套餐价格、流量与解锁状态可能随服务商调整，请以官网最新页面为准。</p>
+            <div style="margin-top:0.5rem"><strong>参考来源与核验依据：</strong><ul style="margin:0.35rem 0 0;padding-left:1.2rem"><li>各协议开源项目公开文档 — 结合 Xray-core、Sing-box、Hysteria2 与 WireGuard 技术规范整理</li></ul></div>
+          </aside>
+          <div class="pill-list" aria-label="本文标签" style="margin-top:1.35rem">
+            <a class="pill-link" href="../search.html?q=%E5%8D%8F%E8%AE%AE%E5%8E%9F%E7%90%86">#协议原理</a>
+            <a class="pill-link" href="../search.html?q=VLESS">#VLESS</a>
+            <a class="pill-link" href="../search.html?q=Trojan">#Trojan</a>
+            <a class="pill-link" href="../search.html?q=Hysteria2">#Hysteria2</a>
+            <a class="pill-link" href="../search.html?q=WireGuard">#WireGuard</a>
+          </div>
+          <nav class="prev-next-nav" aria-label="上下篇文章切换">
+            <a class="pn-card" href="what-is-airport-node-and-subscription.html" rel="prev">
+              <span class="pn-label">← 上一篇（第 1 / 5 篇）</span>
+              <span class="pn-title">什么是机场节点、订阅链接与流量倍率？新手入门必读</span>
+            </a>
+            <a class="pn-index-btn" href="index.html">
+              知识库<br>第 2/5 篇
+            </a>
+            <a class="pn-card pn-card-next" href="direct-relay-iplc-iepl-line-types.html" rel="next">
+              <span class="pn-label">下一篇（第 3 / 5 篇） →</span>
+              <span class="pn-title">直连、中转与 IPLC/IEPL 专线有什么区别？节点线路架构入门</span>
+            </a>
+          </nav>
+        </article>
+      </div>
+
+      <section class="section-block" aria-labelledby="related-heading">
+        <div class="section-bar">
+          <div><span class="section-tag">NEXT READING</span><h2 id="related-heading" style="margin-bottom:0">相关阅读与延伸推荐</h2></div>
+          <a class="section-more" href="../categories/index.html">全部分类归档 →</a>
+        </div>
+        <div class="grid-2"><article class="cyber-card">
+          
+          <div class="cyber-body">
+            <div class="cyber-meta">
+              <span class="chip">机场测评</span>
+              <span class="chip chip-emerald">8.9 / 10</span>
+              
+              
+              <time datetime="2026-12-29">2026-12-29</time>
+            </div>
+            <h3 class="cyber-title"><a href="../reviews/globalcloud.html">全球云 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</a></h3>
+            <p class="cyber-excerpt">全球云（总榜 #15，综合评分 8.9/10）采用中转优化，起步 ¥20 / 月/120 GB / 月，进阶 ¥38/300 GB（800 Mbps / 6 台），支持 VLESS/Trojan，覆盖港 / 台 / 日 / 新 / 美，适合重视节点在线率、中档预算且需要 300GB 大流量的用户。</p>
+            <div class="cyber-foot">
+              <span style="color:var(--ink-muted)">#机场测评 #全球云</span>
+              <span>
+                <a href="https://sswdh.gcvipaff.com/#/?code=GXGAfTDF" target="_blank" rel="noopener noreferrer nofollow sponsored" style="font-weight:600;color:var(--emerald);margin-right:0.65rem">官网 ↗</a>
+                <a href="../reviews/globalcloud.html" style="font-weight:600">阅读全文 →</a>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="cyber-card">
+          
+          <div class="cyber-body">
+            <div class="cyber-meta">
+              <span class="chip">机场测评</span>
+              <span class="chip chip-emerald">9.0 / 10</span>
+              
+              
+              <time datetime="2026-12-29">2026-12-29</time>
+            </div>
+            <h3 class="cyber-title"><a href="../reviews/wavenet.html">浪网 WaveNet 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</a></h3>
+            <p class="cyber-excerpt">浪网 WaveNet（总榜 #13，综合评分 9.0/10）采用自研客户端优化线路，起步 ¥30 / 月/150 GB / 月，进阶 ¥58/360 GB（1000 Mbps / 8 台），支持 VLESS/Trojan，覆盖港 / 台 / 日 / 新 / 美 / 英 / 德，适合追求抗干扰能力、多地区节点与 8 设备高并发的进阶用户。</p>
+            <div class="cyber-foot">
+              <span style="color:var(--ink-muted)">#机场测评 #浪网 WaveNet</span>
+              <span>
+                <a href="https://varnexa.wavenetaff.com/#/?code=fkEQRDHJ" target="_blank" rel="noopener noreferrer nofollow sponsored" style="font-weight:600;color:var(--emerald);margin-right:0.65rem">官网 ↗</a>
+                <a href="../reviews/wavenet.html" style="font-weight:600">阅读全文 →</a>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="cyber-card">
+          
+          <div class="cyber-body">
+            <div class="cyber-meta">
+              <span class="chip">机场测评</span>
+              <span class="chip chip-emerald">9.3 / 10</span>
+              
+              
+              <time datetime="2026-12-29">2026-12-29</time>
+            </div>
+            <h3 class="cyber-title"><a href="../reviews/firefly.html">萤火虫（Firefly） 2026 深度实测报告：套餐价格流量、多地区晚高峰测速与选型指南</a></h3>
+            <p class="cyber-excerpt">萤火虫（Firefly）（总榜 #08，综合评分 9.3/10）采用优质线路，起步 约 ¥8 / 月（年付折算）/60 GB / 月，进阶 ¥16/160 GB（600 Mbps / 5 台），支持 VLESS/Trojan，覆盖港 / 台 / 日 / 新 / 美，适合轻中度资料查阅、预算控制在 15 元左右的新手与日常用户。</p>
+            <div class="cyber-foot">
+              <span style="color:var(--ink-muted)">#机场测评 #萤火虫（Firefly）</span>
+              <span>
+                <a href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="noopener noreferrer nofollow sponsored" style="font-weight:600;color:var(--emerald);margin-right:0.65rem">官网 ↗</a>
+                <a href="../reviews/firefly.html" style="font-weight:600">阅读全文 →</a>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="cyber-card">
+          
+          <div class="cyber-body">
+            <div class="cyber-meta">
+              <span class="chip">使用教程</span>
+              
+              <span class="chip chip-violet">标准配置</span>
+              
+              <time datetime="2026-12-25">2026-12-25</time>
+            </div>
+            <h3 class="cyber-title"><a href="../tutorials/v2rayn-windows-vless-hysteria2-setup.html">Windows 使用 v2rayN 配置 VLESS、Trojan 与 Hysteria2 节点完整教程</a></h3>
+            <p class="cyber-excerpt">演示 v2rayN 新版（含 Xray + Sing-box 内核）添加订阅分组、启用路由规则与快速测速切换 Hysteria2 弱网加速节点的全流程。</p>
+            <div class="cyber-foot">
+              <span style="color:var(--ink-muted)">#使用教程 #v2rayN</span>
+              <span>
+                
+                <a href="../tutorials/v2rayn-windows-vless-hysteria2-setup.html" style="font-weight:600">阅读全文 →</a>
+              </span>
+            </div>
+          </div>
+        </article></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">VPNKnows 机场节点与 VPN 知识站</div>
+          <p style="font-size:0.86rem">专注整理 15 家主流机场价格与流量测评、100 篇深度文章与 30 篇全平台实操教程，帮助普通读者按场景做出理性选择。</p>
+          <p style="font-size:0.82rem;color:var(--ink-muted);margin-bottom:0">本站所列各品牌套餐价格、流量与解锁状态均可能随服务商调整而变化，请以页面标注的核验日期及对应官网最新公示为准。</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Recommendations</div>
+          <ul class="footer-links">
+            <li><a href="../airports/index.html">机场推荐</a></li>
+            <li><a href="../vpns/index.html">VPN 推荐</a></li>
+            <li><a href="../rankings/index.html">15 家机场排行</a></li>
+            <li><a href="../reviews/index.html">全部品牌测评</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Knowledge &amp; Guides</div>
+          <ul class="footer-links">
+            <li><a href="index.html">知识库</a></li>
+            <li><a href="../tutorials/index.html">使用教程（30篇）</a></li>
+            <li><a href="../blog/index.html">博客文章（100篇）</a></li>
+            <li><a href="../categories/index.html">分类与归档</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Site Utility</div>
+          <ul class="footer-links">
+            <li><a href="../search.html">站内搜索</a></li>
+            <li><a href="../about.html">关于本站</a></li>
+            <li><a href="../contact.html">联系我们</a></li>
+            <li><a href="../privacy.html">隐私说明</a></li>
+            <li><a href="../sitemap.xml">站点地图</a></li>
+            <li><a href="../rss.xml">RSS 订阅</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 VPNKnows (vpnknows.blog). All rights reserved.</span>
+        <span>Gmail：<a href="mailto:xintangtang888@gmail.com">xintangtang888@gmail.com</a> · Telegram：<a href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">@xintangtang</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="quick-float" aria-label="快捷阅读跳转">
+    <a class="float-pill" href="direct-relay-iplc-iepl-line-types.html" title="直连、中转与 IPLC/IEPL 专线有什么区别？节点线路架构入门">下一篇 →</a>
+    <button type="button" class="float-pill float-pill-top" id="back-to-top" aria-label="返回页面顶部">↑ 顶部</button>
+  </div>
+
+  <script src="../js/main.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="灵猫 2026 晚高峰测速与评分数据图">
+  <defs>
+    <linearGradient id="bg-civet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#180c17"/>
+      <stop offset="100%" stop-color="#070a12"/>
+    </linearGradient>
+    <radialGradient id="glow-civet" cx="82%" cy="14%" r="58%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="grad-civet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="vgrad-civet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="area-civet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="pat-civet" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="18" cy="18" r="14" fill="none" stroke="#f472b6" stroke-opacity="0.09" stroke-width="1"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#bg-civet)"/>
+  <rect width="640" height="360" rx="18" fill="url(#pat-civet)"/>
+  <rect width="640" height="360" rx="18" fill="url(#glow-civet)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#f472b6" stroke-opacity="0.22"/>
+
+  <!-- Top Header Strip -->
+  <rect x="28" y="24" width="186" height="22" rx="11" fill="#f472b6" fill-opacity="0.14" stroke="#f472b6" stroke-opacity="0.35"/>
+  <text x="121" y="39" text-anchor="middle" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">RANK #06 · ULTRA BANDWIDTH</text>
+  <text x="612" y="39" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-12-29</text>
+
+  <text x="28" y="76" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="800">灵猫 · 实测数据看板</text>
+  <text x="612" y="75" text-anchor="end" fill="#a78bfa" font-family="sans-serif" font-size="12" font-weight="700">IPLC 专线</text>
+  
+  <!-- Left Score Gauge Card -->
+  <rect x="28" y="106" width="184" height="170" rx="14" fill="#0d1424" fill-opacity="0.86" stroke="#f472b6" stroke-opacity="0.28"/>
+  <circle cx="120" cy="176" r="50" fill="none" stroke="#1e293b" stroke-width="9"/>
+  <circle cx="120" cy="176" r="50" fill="none" stroke="url(#grad-civet)" stroke-width="9" stroke-linecap="round"
+    stroke-dasharray="295.3 314.2" transform="rotate(-90 120 176)"/>
+  <text x="120" y="174" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace,Consolas,monospace" font-size="26" font-weight="800">9.4</text>
+  <text x="120" y="194" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="10">OVERALL / 10</text>
+  <text x="120" y="247" text-anchor="middle" fill="#a78bfa" font-family="sans-serif" font-size="11.5" font-weight="700">¥25 / 月 / 150 GB / 月 起</text>
+  <text x="120" y="264" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="10">1000 Mbps · 6 台</text>
+
+  <!-- Right Area Throughput Curve -->
+  <rect x="226" y="106" width="386" height="170" rx="14" fill="#0d1424" fill-opacity="0.86" stroke="#94a3b8" stroke-opacity="0.18"/>
+  <text x="242" y="126" fill="#cbd5e1" font-family="sans-serif" font-size="11.5" font-weight="700">多地区晚高峰峰值吞吐曲线 (Mbps)</text>
+  <line x1="240" y1="150" x2="598" y2="150" stroke="#334155" stroke-dasharray="3 4" stroke-opacity="0.6"/>
+  <line x1="240" y1="192" x2="598" y2="192" stroke="#334155" stroke-dasharray="3 4" stroke-opacity="0.6"/>
+  <line x1="240" y1="234" x2="598" y2="234" stroke="#475569" stroke-opacity="0.7"/>
+  <path d="M240,141.2 L329.5,148.9 L419,136 L508.5,146.3 L598,163.1 L598,234 L240,234 Z" fill="url(#area-civet)"/>
+  <path d="M240,141.2 L329.5,148.9 L419,136 L508.5,146.3 L598,163.1" fill="none" stroke="url(#grad-civet)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <circle cx="240" cy="141.2" r="4.5" fill="#a78bfa" stroke="#080b12" stroke-width="2"/>
+  <text x="240" y="138" text-anchor="middle" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">720M</text>
+  <text x="240" y="251" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">香港</text>
+  <circle cx="329.5" cy="148.9" r="4.5" fill="#a78bfa" stroke="#080b12" stroke-width="2"/>
+  <text x="329.5" y="139.9" text-anchor="middle" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">660M</text>
+  <text x="329.5" y="251" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">台湾</text>
+  <circle cx="419" cy="136" r="4.5" fill="#a78bfa" stroke="#080b12" stroke-width="2"/>
+  <text x="419" y="138" text-anchor="middle" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">760M</text>
+  <text x="419" y="251" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">日本</text>
+  <circle cx="508.5" cy="146.3" r="4.5" fill="#a78bfa" stroke="#080b12" stroke-width="2"/>
+  <text x="508.5" y="138" text-anchor="middle" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">680M</text>
+  <text x="508.5" y="251" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">新加坡</text>
+  <circle cx="598" cy="163.1" r="4.5" fill="#a78bfa" stroke="#080b12" stroke-width="2"/>
+  <text x="598" y="154.1" text-anchor="middle" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">550M</text>
+  <text x="598" y="251" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">美国</text>
+
+  <!-- Bottom 4-Metric Strip -->
+  
+  <rect x="28" y="290" width="134" height="44" rx="10" fill="#0d1424" fill-opacity="0.9" stroke="#94a3b8" stroke-opacity="0.18"/>
+  <text x="40" y="317" fill="#94a3b8" font-family="sans-serif" font-size="11">稳定性</text>
+  <text x="150" y="318" text-anchor="end" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="800">9.4</text>
+  <rect x="178" y="290" width="134" height="44" rx="10" fill="#0d1424" fill-opacity="0.9" stroke="#94a3b8" stroke-opacity="0.18"/>
+  <text x="190" y="317" fill="#94a3b8" font-family="sans-serif" font-size="11">晚高峰</text>
+  <text x="300" y="318" text-anchor="end" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="800">9.3</text>
+  <rect x="328" y="290" width="134" height="44" rx="10" fill="#0d1424" fill-opacity="0.9" stroke="#94a3b8" stroke-opacity="0.18"/>
+  <text x="340" y="317" fill="#94a3b8" font-family="sans-serif" font-size="11">流媒体/AI</text>
+  <text x="450" y="318" text-anchor="end" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="800">9.5</text>
+  <rect x="478" y="290" width="134" height="44" rx="10" fill="#0d1424" fill-opacity="0.9" stroke="#94a3b8" stroke-opacity="0.18"/>
+  <text x="490" y="317" fill="#94a3b8" font-family="sans-serif" font-size="11">性价比</text>
+  <text x="600" y="318" text-anchor="end" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="800">9.0</text>
+</svg>

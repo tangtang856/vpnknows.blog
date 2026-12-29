@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="iOS 使用 Stash / Quantumult X 导入 Clash 订阅与分流策略入门 图解封面">
+  <defs>
+    <linearGradient id="tut-13-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a170c"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <radialGradient id="tut-13-glow" cx="85%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tut-13-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#a3e635"/>
+    </linearGradient>
+    <linearGradient id="tut-13-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="tut-13-pat" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.1" fill="#4ade80" fill-opacity="0.18"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#tut-13-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-13-pat)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-13-glow)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#4ade80" stroke-opacity="0.24"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 22)"><rect x="4" y="0" width="12" height="20" rx="3" fill="none" stroke="#4ade80" stroke-width="2"/><line x1="8" y1="16.5" x2="12" y2="16.5" stroke="#4ade80" stroke-width="1.8" stroke-linecap="round"/></g>
+  <rect x="58" y="21" width="158" height="22" rx="11" fill="#4ade80" fill-opacity="0.14" stroke="#4ade80" stroke-opacity="0.38"/>
+  <text x="70" y="36" fill="#4ade80" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">TUTORIAL #13 · iOS</text>
+  <text x="612" y="36" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-12-05</text>
+
+  <!-- Unique Tutorial Title -->
+  <text x="28" y="74" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">iOS 使用 Stash / Quantumult</text>
+  <text x="28" y="102" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">X 导入 Clash 订阅与分流策略入门</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="url(#tut-13-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+
+  
+  <line x1="320" y1="232" x2="120" y2="176" stroke="#4ade80" stroke-width="1.8" stroke-dasharray="4 3" stroke-opacity="0.72"/>
+  <rect x="28" y="142" width="184" height="68" rx="11" fill="#0d1424" fill-opacity="0.92" stroke="#4ade80" stroke-opacity="0.45"/>
+  <text x="42" y="164" fill="#4ade80" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="800">NODE 01</text>
+  <text x="42" y="184" fill="#f8fafc" font-family="sans-serif" font-size="11.5" font-weight="700">直接导入标准 Clas…</text>
+  <text x="42" y="200" fill="#94a3b8" font-family="sans-serif" font-size="9.5">在 Stash「配置 → 从…</text>
+  <line x1="320" y1="232" x2="520" y2="176" stroke="#a3e635" stroke-width="1.8" stroke-dasharray="4 3" stroke-opacity="0.72"/>
+  <rect x="428" y="142" width="184" height="68" rx="11" fill="#0d1424" fill-opacity="0.92" stroke="#a3e635" stroke-opacity="0.45"/>
+  <text x="442" y="164" fill="#a3e635" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="800">NODE 02</text>
+  <text x="442" y="184" fill="#f8fafc" font-family="sans-serif" font-size="11.5" font-weight="700">检查规则模式与策略组</text>
+  <text x="442" y="200" fill="#94a3b8" font-family="sans-serif" font-size="9.5">在「策略」页确认为规则模式，…</text>
+  <line x1="320" y1="232" x2="120" y2="292" stroke="#4ade80" stroke-width="1.8" stroke-dasharray="4 3" stroke-opacity="0.72"/>
+  <rect x="28" y="258" width="184" height="68" rx="11" fill="#0d1424" fill-opacity="0.92" stroke="#4ade80" stroke-opacity="0.45"/>
+  <text x="42" y="280" fill="#4ade80" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="800">NODE 03</text>
+  <text x="42" y="300" fill="#f8fafc" font-family="sans-serif" font-size="11.5" font-weight="700">查看实时请求诊断分流</text>
+  <text x="42" y="316" fill="#94a3b8" font-family="sans-serif" font-size="9.5">打开「请求」监控面板，可直观…</text>
+  <line x1="320" y1="232" x2="520" y2="292" stroke="#a3e635" stroke-width="1.8" stroke-dasharray="4 3" stroke-opacity="0.72"/>
+  <rect x="428" y="258" width="184" height="68" rx="11" fill="#0d1424" fill-opacity="0.92" stroke="#a3e635" stroke-opacity="0.45"/>
+  <text x="442" y="280" fill="#a3e635" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="800">NODE 04</text>
+  <text x="442" y="300" fill="#f8fafc" font-family="sans-serif" font-size="11.5" font-weight="700">配置定时同步与覆写</text>
+  <text x="442" y="316" fill="#94a3b8" font-family="sans-serif" font-size="9.5">在配置详情中启用每日自动更新…</text>
+  <!-- Center Hub -->
+  <circle cx="320" cy="232" r="54" fill="url(#tut-13-area)" stroke="#4ade80" stroke-opacity="0.5" stroke-width="1.8"/>
+  <circle cx="320" cy="232" r="38" fill="#0d1424" stroke="url(#tut-13-grad)" stroke-width="2.5"/>
+  <g transform="translate(310, 214)"><rect x="4" y="0" width="12" height="20" rx="3" fill="none" stroke="#4ade80" stroke-width="2"/><line x1="8" y1="16.5" x2="12" y2="16.5" stroke="#4ade80" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="320" y="248" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-size="10.5" font-weight="800">iOS</text>
+</svg>

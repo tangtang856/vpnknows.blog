@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Chrome / Edge 使用 ZeroOmega / SwitchyOmega 按域名独立分流教程 图解封面">
+  <defs>
+    <linearGradient id="tut-26-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07161a"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <radialGradient id="tut-26-glow" cx="15%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tut-26-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="tut-26-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="tut-26-pat" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#06b6d4" stroke-opacity="0.12" stroke-width="1"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#tut-26-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-26-pat)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-26-glow)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#06b6d4" stroke-opacity="0.24"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 22)"><path d="M10 1L19 6v8l-9 5-9-5V6z" fill="none" stroke="#06b6d4" stroke-width="2" stroke-linejoin="round"/><circle cx="10" cy="10" r="2.6" fill="#06b6d4"/></g>
+  <rect x="58" y="21" width="178" height="22" rx="11" fill="#06b6d4" fill-opacity="0.14" stroke="#06b6d4" stroke-opacity="0.38"/>
+  <text x="70" y="36" fill="#06b6d4" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">TUTORIAL #26 · 开发与排错</text>
+  <text x="612" y="36" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-11-09</text>
+
+  <!-- Unique Tutorial Title -->
+  <text x="28" y="74" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">Chrome / Edge 使用 ZeroOmega</text>
+  <text x="28" y="102" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">/ SwitchyOmega 按域名独立分流教程</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="url(#tut-26-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+
+  
+  <rect x="28" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#06b6d4" stroke-opacity="0.45"/>
+  <rect x="28" y="142" width="137" height="5" rx="2.5" fill="#06b6d4" fill-opacity="0.85"/>
+  <text x="40" y="168" fill="#06b6d4" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 01</text>
+  <text x="40" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">新建指向本地端口…</text>
+  <text x="40" y="214" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">代理情景模式</text>
+  <text x="40" y="242" fill="#94a3b8" font-family="sans-serif" font-size="10.5">在扩展中新建名为 …</text>
+  <text x="40" y="260" fill="#94a3b8" font-family="sans-serif" font-size="10.5">LocalProxy…</text>
+  <circle cx="149" cy="280" r="3.5" fill="#06b6d4" fill-opacity="0.7"/>
+  <path d="M167 222 L175 222" stroke="#06b6d4" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="177" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.45"/>
+  <rect x="177" y="142" width="137" height="5" rx="2.5" fill="#34d399" fill-opacity="0.85"/>
+  <text x="189" y="168" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 02</text>
+  <text x="189" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">配置自动切换（A…</text>
+  <text x="189" y="214" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">to Switch…</text>
+  <text x="189" y="242" fill="#94a3b8" font-family="sans-serif" font-size="10.5">在自动切换中按域名…</text>
+  <text x="189" y="260" fill="#94a3b8" font-family="sans-serif" font-size="10.5">配符（如 `*.gi…</text>
+  <circle cx="298" cy="280" r="3.5" fill="#34d399" fill-opacity="0.7"/>
+  <path d="M316 222 L324 222" stroke="#34d399" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="326" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#06b6d4" stroke-opacity="0.45"/>
+  <rect x="326" y="142" width="137" height="5" rx="2.5" fill="#06b6d4" fill-opacity="0.85"/>
+  <text x="338" y="168" fill="#06b6d4" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 03</text>
+  <text x="338" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">一键添加临时遗漏…</text>
+  <text x="338" y="214" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">名</text>
+  <text x="338" y="242" fill="#94a3b8" font-family="sans-serif" font-size="10.5">浏览网页时遇到未走…</text>
+  <text x="338" y="260" fill="#94a3b8" font-family="sans-serif" font-size="10.5">理的海外站点，直接点…</text>
+  <circle cx="447" cy="280" r="3.5" fill="#06b6d4" fill-opacity="0.7"/>
+  <path d="M465 222 L473 222" stroke="#06b6d4" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="475" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.45"/>
+  <rect x="475" y="142" width="137" height="5" rx="2.5" fill="#34d399" fill-opacity="0.85"/>
+  <text x="487" y="168" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 04</text>
+  <text x="487" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">多浏览器配置文件…</text>
+  <text x="487" y="214" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">立隔离</text>
+  <text x="487" y="242" fill="#94a3b8" font-family="sans-serif" font-size="10.5">工作 Profil…</text>
+  <text x="487" y="260" fill="#94a3b8" font-family="sans-serif" font-size="10.5">保持直连，海外检索 …</text>
+  <circle cx="596" cy="280" r="3.5" fill="#34d399" fill-opacity="0.7"/>
+  
+  <rect x="28" y="310" width="584" height="28" rx="8" fill="#0d1424" fill-opacity="0.85" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <text x="42" y="328" fill="#06b6d4" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">PLATFORM: Chrome / Edge</text>
+  <text x="598" y="328" text-anchor="end" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">标准配置 · 约 6 分钟</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="iOS 按需连接（On Demand）设置教程：在家自动直连、外出自动开启加密 图解封面">
+  <defs>
+    <linearGradient id="tut-14-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1321"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <radialGradient id="tut-14-glow" cx="15%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tut-14-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="tut-14-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="tut-14-pat" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#22d3ee" stroke-opacity="0.12" stroke-width="1"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#tut-14-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-14-pat)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-14-glow)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#22d3ee" stroke-opacity="0.24"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 22)"><rect x="4" y="0" width="12" height="20" rx="3" fill="none" stroke="#22d3ee" stroke-width="2"/><line x1="8" y1="16.5" x2="12" y2="16.5" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round"/></g>
+  <rect x="58" y="21" width="158" height="22" rx="11" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.38"/>
+  <text x="70" y="36" fill="#22d3ee" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">TUTORIAL #14 · iOS</text>
+  <text x="612" y="36" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-12-03</text>
+
+  <!-- Unique Tutorial Title -->
+  <text x="28" y="74" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">iOS 按需连接（On Demand）设置教程</text>
+  <text x="28" y="102" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">：在家自动直连、外出自动开启加密</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="url(#tut-14-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+
+  
+  <rect x="28" y="138" width="386" height="196" rx="14" fill="#0d1424" fill-opacity="0.88" stroke="#94a3b8" stroke-opacity="0.2"/>
+  <line x1="52" y1="164" x2="52" y2="296" stroke="url(#tut-14-grad)" stroke-width="2.2" stroke-opacity="0.65"/>
+  
+  <circle cx="52" cy="164" r="8" fill="#0d1424" stroke="#22d3ee" stroke-width="2.4"/>
+  <circle cx="52" cy="164" r="3" fill="#22d3ee"/>
+  <text x="72" y="162" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">进入客户端按需连接设置页</text>
+  <text x="72" y="178" fill="#94a3b8" font-family="sans-serif" font-size="10">在 Shadowrocket「设置 → 按需连接」或 …</text>
+  <circle cx="52" cy="208" r="8" fill="#0d1424" stroke="#c084fc" stroke-width="2.4"/>
+  <circle cx="52" cy="208" r="3" fill="#c084fc"/>
+  <text x="72" y="206" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">配置蜂窝网络与未知 Wi-Fi 触发策略</text>
+  <text x="72" y="222" fill="#94a3b8" font-family="sans-serif" font-size="10">开启「按需连接」，让手机离开信任网络或切换 5G 时自…</text>
+  <circle cx="52" cy="252" r="8" fill="#0d1424" stroke="#22d3ee" stroke-width="2.4"/>
+  <circle cx="52" cy="252" r="3" fill="#22d3ee"/>
+  <text x="72" y="250" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">按需添加信任家庭 Wi-Fi 名称（可…</text>
+  <text x="72" y="266" fill="#94a3b8" font-family="sans-serif" font-size="10">若家中已部署旁路由，可将家庭 Wi-Fi SSID 加…</text>
+  <circle cx="52" cy="296" r="8" fill="#0d1424" stroke="#c084fc" stroke-width="2.4"/>
+  <circle cx="52" cy="296" r="3" fill="#c084fc"/>
+  <text x="72" y="294" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">实测开关 Wi-Fi 验证切换速度</text>
+  <text x="72" y="310" fill="#94a3b8" font-family="sans-serif" font-size="10">手动在控制中心开关一次 Wi-Fi，确认顶部 VPN …</text>
+
+  <!-- Right Spec Cards -->
+  <rect x="428" y="138" width="184" height="60" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.4"/>
+  <text x="444" y="160" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">DIFFICULTY</text>
+  <text x="444" y="185" fill="#22d3ee" font-family="sans-serif" font-size="16" font-weight="800">标准配置</text>
+
+  <rect x="428" y="206" width="184" height="60" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#c084fc" stroke-opacity="0.35"/>
+  <text x="444" y="228" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">ESTIMATED TIME</text>
+  <text x="444" y="253" fill="#c084fc" font-family="sans-serif" font-size="16" font-weight="800">约 5 分钟</text>
+
+  <rect x="428" y="274" width="184" height="60" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#94a3b8" stroke-opacity="0.2"/>
+  <text x="444" y="296" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">TAGS</text>
+  <text x="444" y="320" fill="#e2e8f0" font-family="sans-serif" font-size="11.5" font-weight="600">按需连接 · iOS</text>
+</svg>

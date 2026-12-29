@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="macOS（Apple Silicon / Intel）安装 Clash Verge 与首次安全放行教程 图解封面">
+  <defs>
+    <linearGradient id="tut-6-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#130c20"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <radialGradient id="tut-6-glow" cx="15%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tut-6-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="tut-6-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="tut-6-pat" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 10v8M10 14h8" stroke="#a78bfa" stroke-opacity="0.14" stroke-width="1"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#tut-6-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-6-pat)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-6-glow)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#a78bfa" stroke-opacity="0.24"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 22)"><rect x="0" y="2" width="20" height="14" rx="2.5" fill="none" stroke="#a78bfa" stroke-width="2"/><line x1="6" y1="19" x2="14" y2="19" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="9" r="2.2" fill="#a78bfa"/></g>
+  <rect x="58" y="21" width="178" height="22" rx="11" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.38"/>
+  <text x="70" y="36" fill="#a78bfa" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">TUTORIAL #06 · macOS</text>
+  <text x="612" y="36" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-12-19</text>
+
+  <!-- Unique Tutorial Title -->
+  <text x="28" y="74" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">macOS（Apple Silicon / Intel）安装</text>
+  <text x="28" y="102" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">Clash Verge 与首次安全放行教程</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="url(#tut-6-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+
+  
+  <rect x="28" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#a78bfa" stroke-opacity="0.45"/>
+  <rect x="28" y="142" width="137" height="5" rx="2.5" fill="#a78bfa" fill-opacity="0.85"/>
+  <text x="40" y="168" fill="#a78bfa" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 01</text>
+  <text x="40" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">下载匹配芯片架构…</text>
+  <text x="40" y="214" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">DMG 镜像</text>
+  <text x="40" y="242" fill="#94a3b8" font-family="sans-serif" font-size="10.5">Apple M 系…</text>
+  <text x="40" y="260" fill="#94a3b8" font-family="sans-serif" font-size="10.5">芯片下载 `aarc…</text>
+  <circle cx="149" cy="280" r="3.5" fill="#a78bfa" fill-opacity="0.7"/>
+  <path d="M167 222 L175 222" stroke="#a78bfa" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="177" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#f472b6" stroke-opacity="0.45"/>
+  <rect x="177" y="142" width="137" height="5" rx="2.5" fill="#f472b6" fill-opacity="0.85"/>
+  <text x="189" y="168" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 02</text>
+  <text x="189" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">处理首次运行安全…</text>
+  <text x="189" y="214" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">证提示</text>
+  <text x="189" y="242" fill="#94a3b8" font-family="sans-serif" font-size="10.5">若提示无法打开，在…</text>
+  <text x="189" y="260" fill="#94a3b8" font-family="sans-serif" font-size="10.5">系统设置 → 隐私与…</text>
+  <circle cx="298" cy="280" r="3.5" fill="#f472b6" fill-opacity="0.7"/>
+  <path d="M316 222 L324 222" stroke="#f472b6" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="326" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#a78bfa" stroke-opacity="0.45"/>
+  <rect x="326" y="142" width="137" height="5" rx="2.5" fill="#a78bfa" fill-opacity="0.85"/>
+  <text x="338" y="168" fill="#a78bfa" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 03</text>
+  <text x="338" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">导入订阅并配置菜…</text>
+  <text x="338" y="214" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">栏快捷切换</text>
+  <text x="338" y="242" fill="#94a3b8" font-family="sans-serif" font-size="10.5">粘贴机场订阅链接激…</text>
+  <text x="338" y="260" fill="#94a3b8" font-family="sans-serif" font-size="10.5">配置，在设置中开启菜…</text>
+  <circle cx="447" cy="280" r="3.5" fill="#a78bfa" fill-opacity="0.7"/>
+  <path d="M465 222 L473 222" stroke="#a78bfa" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="475" y="142" width="137" height="156" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#f472b6" stroke-opacity="0.45"/>
+  <rect x="475" y="142" width="137" height="5" rx="2.5" fill="#f472b6" fill-opacity="0.85"/>
+  <text x="487" y="168" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="800">STEP 04</text>
+  <text x="487" y="196" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">验证规则分流与唤…</text>
+  <text x="487" y="214" fill="#f8fafc" font-family="sans-serif" font-size="12.5" font-weight="700">重连</text>
+  <text x="487" y="242" fill="#94a3b8" font-family="sans-serif" font-size="10.5">测试 Safari…</text>
+  <text x="487" y="260" fill="#94a3b8" font-family="sans-serif" font-size="10.5">Chrome 国内外…</text>
+  <circle cx="596" cy="280" r="3.5" fill="#f472b6" fill-opacity="0.7"/>
+  
+  <rect x="28" y="310" width="584" height="28" rx="8" fill="#0d1424" fill-opacity="0.85" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <text x="42" y="328" fill="#a78bfa" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">PLATFORM: macOS (M1/M2/M3/M4 &amp; Inte…</text>
+  <text x="598" y="328" text-anchor="end" fill="#f472b6" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">新手友好 · 约 6 分钟</text>
+</svg>

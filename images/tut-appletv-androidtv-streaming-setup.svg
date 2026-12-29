@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Apple TV 与 Android TV 客厅 4K 流媒体代理配置教程 图解封面">
+  <defs>
+    <linearGradient id="tut-22-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07161a"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <radialGradient id="tut-22-glow" cx="15%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tut-22-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="tut-22-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="tut-22-pat" width="32" height="28" patternUnits="userSpaceOnUse"><path d="M8 2 L24 2 L30 14 L24 26 L8 26 L2 14 Z" fill="none" stroke="#06b6d4" stroke-opacity="0.11" stroke-width="1"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#tut-22-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-22-pat)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-22-glow)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#06b6d4" stroke-opacity="0.24"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 22)"><path d="M10 1L19 6v8l-9 5-9-5V6z" fill="none" stroke="#06b6d4" stroke-width="2" stroke-linejoin="round"/><circle cx="10" cy="10" r="2.6" fill="#06b6d4"/></g>
+  <rect x="58" y="21" width="188" height="22" rx="11" fill="#06b6d4" fill-opacity="0.14" stroke="#06b6d4" stroke-opacity="0.38"/>
+  <text x="70" y="36" fill="#06b6d4" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">TUTORIAL #22 · 路由器/TV</text>
+  <text x="612" y="36" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-11-17</text>
+
+  <!-- Unique Tutorial Title -->
+  <text x="28" y="74" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">Apple TV 与 Android</text>
+  <text x="28" y="102" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">TV 客厅 4K 流媒体代理配置教程</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="url(#tut-22-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+
+  
+  <rect x="28" y="148" width="318" height="36" rx="9" fill="#0d1424" fill-opacity="0.9" stroke="#06b6d4" stroke-opacity="0.35"/>
+  <circle cx="48" cy="166" r="10" fill="#06b6d4" fill-opacity="0.18"/>
+  <text x="48" y="170" text-anchor="middle" fill="#06b6d4" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">1</text>
+  <text x="68" y="170" fill="#f1f5f9" font-family="sans-serif" font-size="11.5" font-weight="600">在 Apple TV 安装支持 t…</text>
+  <rect x="28" y="192" width="318" height="36" rx="9" fill="#0d1424" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.35"/>
+  <circle cx="48" cy="210" r="10" fill="#34d399" fill-opacity="0.18"/>
+  <text x="48" y="214" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">2</text>
+  <text x="68" y="214" fill="#f1f5f9" font-family="sans-serif" font-size="11.5" font-weight="600">用 iPhone 扫码同步机场订阅</text>
+  <rect x="28" y="236" width="318" height="36" rx="9" fill="#0d1424" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.35"/>
+  <circle cx="48" cy="254" r="10" fill="#34d399" fill-opacity="0.18"/>
+  <text x="48" y="258" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">3</text>
+  <text x="68" y="258" fill="#f1f5f9" font-family="sans-serif" font-size="11.5" font-weight="600">固定流媒体地区策略组</text>
+  <rect x="28" y="280" width="318" height="36" rx="9" fill="#0d1424" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.35"/>
+  <circle cx="48" cy="298" r="10" fill="#34d399" fill-opacity="0.18"/>
+  <text x="48" y="302" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">4</text>
+  <text x="68" y="302" fill="#f1f5f9" font-family="sans-serif" font-size="11.5" font-weight="600">Android TV 端替代配置</text>
+  <!-- Right Mock Terminal -->
+  <rect x="362" y="142" width="250" height="190" rx="12" fill="#070b14" stroke="#06b6d4" stroke-opacity="0.38"/>
+  <rect x="362" y="142" width="250" height="28" rx="12" fill="#111827"/>
+  <circle cx="380" cy="156" r="4" fill="#fb7185"/>
+  <circle cx="394" cy="156" r="4" fill="#fbbf24"/>
+  <circle cx="408" cy="156" r="4" fill="#34d399"/>
+  <text x="498" y="160" text-anchor="middle" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="9.5">config-check.sh</text>
+  <text x="378" y="192" fill="#06b6d4" font-family="ui-monospace,Consolas,monospace" font-size="10">$ profile --verify</text>
+  <text x="378" y="212" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">mode: <tspan fill="#34d399">Rule (Smart)</tspan></text>
+  <text x="378" y="232" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">target: <tspan fill="#e2e8f0">路由器/TV</tspan></text>
+  <text x="378" y="252" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">eta: <tspan fill="#fbbf24">约 7 分钟</tspan></text>
+  <line x1="378" y1="268" x2="596" y2="268" stroke="#1e293b"/>
+  <rect x="378" y="280" width="218" height="36" rx="7" fill="#06b6d4" fill-opacity="0.1"/>
+  <text x="390" y="302" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10.5" font-weight="700">✓ 4 STEPS VERIFIED READY</text>
+</svg>

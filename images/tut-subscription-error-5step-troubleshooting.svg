@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="订阅更新失败、节点全红超时 5 步快速排错实战教程 图解封面">
+  <defs>
+    <linearGradient id="tut-29-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071320"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </linearGradient>
+    <radialGradient id="tut-29-glow" cx="85%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tut-29-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="tut-29-area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="tut-29-pat" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="18" cy="18" r="13" fill="none" stroke="#22d3ee" stroke-opacity="0.1" stroke-width="1"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#tut-29-bg)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-29-pat)"/>
+  <rect width="640" height="360" rx="18" fill="url(#tut-29-glow)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#22d3ee" stroke-opacity="0.24"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(28, 22)"><path d="M10 1L19 6v8l-9 5-9-5V6z" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linejoin="round"/><circle cx="10" cy="10" r="2.6" fill="#22d3ee"/></g>
+  <rect x="58" y="21" width="178" height="22" rx="11" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.38"/>
+  <text x="70" y="36" fill="#22d3ee" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="800">TUTORIAL #29 · 开发与排错</text>
+  <text x="612" y="36" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-11-03</text>
+
+  <!-- Unique Tutorial Title -->
+  <text x="28" y="74" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">订阅更新失败、节点全红超时</text>
+  <text x="28" y="102" fill="#e2e8f0" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="19.5" font-weight="800">5 步快速排错实战教程</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="url(#tut-29-grad)" stroke-width="1.6" stroke-opacity="0.45"/>
+
+  
+  <rect x="28" y="138" width="386" height="196" rx="14" fill="#0d1424" fill-opacity="0.88" stroke="#94a3b8" stroke-opacity="0.2"/>
+  <line x1="52" y1="164" x2="52" y2="296" stroke="url(#tut-29-grad)" stroke-width="2.2" stroke-opacity="0.65"/>
+  
+  <circle cx="52" cy="164" r="8" fill="#0d1424" stroke="#22d3ee" stroke-width="2.4"/>
+  <circle cx="52" cy="164" r="3" fill="#22d3ee"/>
+  <text x="72" y="162" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">第 1 步：核查套餐有效期与剩余流量</text>
+  <text x="72" y="178" fill="#94a3b8" font-family="sans-serif" font-size="10">登录机场官网确认账号未过期且剩余流量大于 0。</text>
+  <circle cx="52" cy="208" r="8" fill="#0d1424" stroke="#38bdf8" stroke-width="2.4"/>
+  <circle cx="52" cy="208" r="3" fill="#38bdf8"/>
+  <text x="72" y="206" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">第 2 步：关闭旧代理后重新拉取订阅</text>
+  <text x="72" y="222" fill="#94a3b8" font-family="sans-serif" font-size="10">暂时关闭系统代理与 TUN 开关，再点更新订阅（必要时…</text>
+  <circle cx="52" cy="252" r="8" fill="#0d1424" stroke="#22d3ee" stroke-width="2.4"/>
+  <circle cx="52" cy="252" r="3" fill="#22d3ee"/>
+  <text x="72" y="250" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">第 3 步：校准设备系统时间</text>
+  <text x="72" y="266" fill="#94a3b8" font-family="sans-serif" font-size="10">在系统设置中点一次「自动同步网络时间」，消除因时钟偏差…</text>
+  <circle cx="52" cy="296" r="8" fill="#0d1424" stroke="#38bdf8" stroke-width="2.4"/>
+  <circle cx="52" cy="296" r="3" fill="#38bdf8"/>
+  <text x="72" y="294" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">第 4 步：切换同地区备用节点与不同协议</text>
+  <text x="72" y="310" fill="#94a3b8" font-family="sans-serif" font-size="10">避开热门 01 号节点，在 Trojan/VLESS …</text>
+
+  <!-- Right Spec Cards -->
+  <rect x="428" y="138" width="184" height="60" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.4"/>
+  <text x="444" y="160" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">DIFFICULTY</text>
+  <text x="444" y="185" fill="#22d3ee" font-family="sans-serif" font-size="16" font-weight="800">新手友好</text>
+
+  <rect x="428" y="206" width="184" height="60" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <text x="444" y="228" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">ESTIMATED TIME</text>
+  <text x="444" y="253" fill="#38bdf8" font-family="sans-serif" font-size="16" font-weight="800">约 5 分钟</text>
+
+  <rect x="428" y="274" width="184" height="60" rx="12" fill="#0d1424" fill-opacity="0.9" stroke="#94a3b8" stroke-opacity="0.2"/>
+  <text x="444" y="296" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="9.5">TAGS</text>
+  <text x="444" y="320" fill="#e2e8f0" font-family="sans-serif" font-size="11.5" font-weight="600">故障排查 · 订阅失败</text>
+</svg>

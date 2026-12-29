@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="隐形人 2026 晚高峰测速与评分数据图">
+  <defs>
+    <linearGradient id="bg-invisible" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071713"/>
+      <stop offset="100%" stop-color="#070a12"/>
+    </linearGradient>
+    <radialGradient id="glow-invisible" cx="82%" cy="14%" r="58%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="grad-invisible" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="vgrad-invisible" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="area-invisible" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="pat-invisible" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="18" cy="18" r="14" fill="none" stroke="#34d399" stroke-opacity="0.09" stroke-width="1"/></pattern>
+  </defs>
+
+  <rect width="640" height="360" rx="18" fill="url(#bg-invisible)"/>
+  <rect width="640" height="360" rx="18" fill="url(#pat-invisible)"/>
+  <rect width="640" height="360" rx="18" fill="url(#glow-invisible)"/>
+  <rect x="10" y="10" width="620" height="340" rx="14" fill="none" stroke="#34d399" stroke-opacity="0.22"/>
+
+  <!-- Top Header Strip -->
+  <rect x="28" y="24" width="186" height="22" rx="11" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.35"/>
+  <text x="121" y="39" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">RANK #10 · DUAL-ISP IEPL</text>
+  <text x="612" y="39" text-anchor="end" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10">VPNKNOWS.BLOG · 2026-12-29</text>
+
+  <text x="28" y="76" fill="#f8fafc" font-family="-apple-system,PingFang SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="800">隐形人 · 实测数据看板</text>
+  <text x="612" y="75" text-anchor="end" fill="#2dd4bf" font-family="sans-serif" font-size="12" font-weight="700">IEPL 纯专线</text>
+  
+  <!-- Top Network Backbone Topology Strip -->
+  <rect x="28" y="98" width="584" height="72" rx="12" fill="#0d1424" fill-opacity="0.88" stroke="#34d399" stroke-opacity="0.26"/>
+  <line x1="112" y1="128" x2="220" y2="146" stroke="url(#grad-invisible)" stroke-width="2" stroke-dasharray="4 3"/><line x1="220" y1="146" x2="328" y2="128" stroke="url(#grad-invisible)" stroke-width="2" stroke-dasharray="4 3"/><line x1="328" y1="128" x2="436" y2="146" stroke="url(#grad-invisible)" stroke-width="2" stroke-dasharray="4 3"/><line x1="436" y1="146" x2="544" y2="128" stroke="url(#grad-invisible)" stroke-width="2" stroke-dasharray="4 3"/>
+  
+  <circle cx="112" cy="128" r="11" fill="#34d399" fill-opacity="0.16"/>
+  <circle cx="112" cy="128" r="4.5" fill="#2dd4bf" stroke="#080b12" stroke-width="1.5"/>
+  <text x="112" y="150" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="9.5" font-weight="600">香港 · 37 ms</text>
+  <circle cx="220" cy="146" r="11" fill="#34d399" fill-opacity="0.16"/>
+  <circle cx="220" cy="146" r="4.5" fill="#2dd4bf" stroke="#080b12" stroke-width="1.5"/>
+  <text x="220" y="168" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="9.5" font-weight="600">台湾 · 50 ms</text>
+  <circle cx="328" cy="128" r="11" fill="#34d399" fill-opacity="0.16"/>
+  <circle cx="328" cy="128" r="4.5" fill="#2dd4bf" stroke="#080b12" stroke-width="1.5"/>
+  <text x="328" y="150" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="9.5" font-weight="600">日本东京 · 55 ms</text>
+  <circle cx="436" cy="146" r="11" fill="#34d399" fill-opacity="0.16"/>
+  <circle cx="436" cy="146" r="4.5" fill="#2dd4bf" stroke="#080b12" stroke-width="1.5"/>
+  <text x="436" y="168" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="9.5" font-weight="600">新加坡 · 72 ms</text>
+  <circle cx="544" cy="128" r="11" fill="#34d399" fill-opacity="0.16"/>
+  <circle cx="544" cy="128" r="4.5" fill="#2dd4bf" stroke="#080b12" stroke-width="1.5"/>
+  <text x="544" y="150" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="9.5" font-weight="600">美国 · 156 ms</text>
+
+  <!-- Bottom Left Vertical Throughput Spectrum -->
+  <rect x="28" y="182" width="388" height="152" rx="14" fill="#0d1424" fill-opacity="0.88" stroke="#94a3b8" stroke-opacity="0.18"/>
+  <text x="44" y="203" fill="#cbd5e1" font-family="sans-serif" font-size="11" font-weight="700">晚高峰单线程/多线程峰值速率分布 (Mbps)</text>
+  
+  <rect x="56" y="224" width="38" height="80" rx="6" fill="url(#vgrad-invisible)"/>
+  <text x="75" y="218" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">820M</text>
+  <text x="75" y="321" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">香港</text>
+  <rect x="126" y="232" width="38" height="72" rx="6" fill="url(#vgrad-invisible)"/>
+  <text x="145" y="226" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">740M</text>
+  <text x="145" y="321" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">台湾</text>
+  <rect x="196" y="220" width="38" height="84" rx="6" fill="url(#vgrad-invisible)"/>
+  <text x="215" y="214" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">860M</text>
+  <text x="215" y="321" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">日本东京</text>
+  <rect x="266" y="229" width="38" height="75" rx="6" fill="url(#vgrad-invisible)"/>
+  <text x="285" y="223" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">770M</text>
+  <text x="285" y="321" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">新加坡</text>
+  <rect x="336" y="241" width="38" height="63" rx="6" fill="url(#vgrad-invisible)"/>
+  <text x="355" y="235" text-anchor="middle" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700">640M</text>
+  <text x="355" y="321" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="10">美国</text>
+
+  <!-- Bottom Right Score & Pricing Highlight -->
+  <rect x="428" y="182" width="184" height="152" rx="14" fill="#0d1424" fill-opacity="0.9" stroke="#2dd4bf" stroke-opacity="0.34"/>
+  <text x="444" y="205" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="10">BENCHMARK RATING</text>
+  <text x="444" y="244" fill="#f8fafc" font-family="ui-monospace,Consolas,monospace" font-size="34" font-weight="800">9.2</text>
+  <text x="598" y="240" text-anchor="end" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">/ 10</text>
+  <line x1="444" y1="258" x2="596" y2="258" stroke="#334155" stroke-opacity="0.6"/>
+  <text x="444" y="278" fill="#2dd4bf" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">¥24 / 144 GB</text>
+  <text x="444" y="298" fill="#cbd5e1" font-family="ui-monospace,Consolas,monospace" font-size="11">¥48 / 350 GB</text>
+  <text x="444" y="318" fill="#94a3b8" font-family="sans-serif" font-size="10">1000 Mbps · 8 台</text>
+</svg>
